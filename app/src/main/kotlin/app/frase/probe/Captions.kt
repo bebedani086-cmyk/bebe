@@ -90,7 +90,7 @@ class Captions(private val ctx: Service, private val onStop: () -> Unit) {
     /** Shows the sentence so far. Only its last two lines are visible, and a full line never re-wraps. */
     fun show(text: CharSequence, done: Boolean, clearAfterMs: Long) {
         if (failed) return
-        val room = min(screen().x * 0.92f, dp(640).toFloat()) - caption.paddingLeft - caption.paddingRight - dp(2)
+        val room = params.width - caption.paddingLeft - caption.paddingRight - dp(2)
         val lines = Lines.wrap(text.toString()) { caption.paint.measureText(it) <= room }
             .map { text.subSequence(it.first, it.last + 1) }
         if (lines.isEmpty()) return
@@ -128,8 +128,15 @@ class Captions(private val ctx: Service, private val onStop: () -> Unit) {
     private fun setVisible(v: View, visible: Boolean) {
         v.visibility = if (visible) View.VISIBLE else View.GONE
         val empty = caption.visibility == View.GONE && controls.visibility == View.GONE
-        root.visibility = if (empty) View.GONE else View.VISIBLE
+        root.visibility = if (empty || covered) View.GONE else View.VISIBLE
     }
+
+    /** True while Frase's own screen is open, so the captions don't sit on its buttons. */
+    var covered = SubtitleService.appOpen
+        set(value) {
+            field = value
+            setVisible(caption, caption.visibility == View.VISIBLE)
+        }
 
     fun showControls(ms: Long) {
         setVisible(controls, true)
@@ -163,6 +170,8 @@ class Captions(private val ctx: Service, private val onStop: () -> Unit) {
             Spot.TALL -> s.y * 22 / 100 // above the names and buttons in TikTok and Reels
             Spot.WIDE -> s.y - statusBar() - s.x * 9 / 16 + dp(6) // the bottom edge of a 16:9 video at the top
         }
+        // An exact width: with "wrap content" Android would squeeze the lines to a dialog's width.
+        params.width = min(s.x * 92 / 100, dp(640))
         params.y = (Prefs.height(ctx, spot) ?: normal).coerceIn(0, max(0, s.y - dp(60)))
         spotButton.visibility = if (spot == Spot.SIDEWAYS) View.GONE else View.VISIBLE
         spotButton.text = if (spot == Spot.WIDE) "↓ TikTok, Reels" else "↑ YouTube"

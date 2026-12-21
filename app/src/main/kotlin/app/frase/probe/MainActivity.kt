@@ -62,11 +62,17 @@ class MainActivity : Activity() {
 
     override fun onResume() {
         super.onResume()
+        SubtitleService.appOpen = true
         if (waitingForOverlay) {
             waitingForOverlay = false
             if (overlayOk) next() else note = "Turn on “Display over other apps” for Frase, so subtitles can sit on top of your videos."
         }
         render()
+    }
+
+    override fun onPause() {
+        SubtitleService.appOpen = false
+        super.onPause()
     }
 
     private val overlayOk get() = Settings.canDrawOverlays(this)

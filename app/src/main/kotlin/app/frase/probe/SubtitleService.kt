@@ -36,6 +36,14 @@ class SubtitleService : Service() {
         const val ACTION_STOP = "app.frase.probe.STOP"
         @Volatile var running = false
 
+        // Main thread only.
+        private var current: SubtitleService? = null
+        var appOpen = false
+            set(value) {
+                field = value
+                current?.captions?.covered = value
+            }
+
         private const val TAG = "Frase"
         private const val CHANNEL = "subtitles"
         private const val CHUNK = SpanishEngine.RATE / 10 // 100 ms
@@ -78,6 +86,7 @@ class SubtitleService : Service() {
             return START_NOT_STICKY
         }
         running = true
+        current = this
         captions = Captions(this, onStop = { stopSelf() }).also { it.hint("Getting ready…", 0) }
         try {
             val p = getSystemService(MediaProjectionManager::class.java).getMediaProjection(code, data)
@@ -187,6 +196,7 @@ class SubtitleService : Service() {
 
     override fun onDestroy() {
         running = false
+        current = null
         active = false
         runCatching { listenThread?.join(500) }
         record?.let {
