@@ -198,6 +198,8 @@ class Captions(private val ctx: Service, private val onStop: () -> Unit) {
     private fun setVisible(v: View, visible: Boolean) {
         v.visibility = if (visible) View.VISIBLE else View.GONE
         gap.visibility = gear.visibility
+        // Full width while the gear shows, so it stays put for tapping as the words change.
+        caption.minWidth = if (gear.visibility == View.VISIBLE) captionWidth else 0
         val empty = listOf(caption, gear, settings).all { it.visibility == View.GONE }
         root.visibility = if (empty || covered) View.GONE else View.VISIBLE
         // Only as wide as needed, so the video app's own buttons beside the captions keep working.
@@ -279,6 +281,7 @@ class Captions(private val ctx: Service, private val onStop: () -> Unit) {
         lastLine = null // the room for a line may have changed
         // An exact width: with "wrap content" Android would squeeze the lines to a dialog's width.
         captionWidth = min(s.x - 2 * dp(SIDE), dp(640))
+        if (gear.visibility == View.VISIBLE) caption.minWidth = captionWidth
         params.width = captionWidth + if (gear.visibility == View.VISIBLE) 2 * dp(SIDE) else 0
         params.y = (Prefs.height(ctx, spot) ?: normal).coerceIn(0, max(0, s.y - dp(60)))
         spotButton.visibility = if (spot == Spot.SIDEWAYS) View.GONE else View.VISIBLE
