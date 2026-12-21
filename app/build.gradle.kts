@@ -11,8 +11,9 @@ android {
         applicationId = "app.frase.probe"
         minSdk = 29 // Android 10: the first version that lets an app hear other apps' audio
         targetSdk = 35
-        versionCode = 1
-        versionName = "0.1"
+        versionCode = 2
+        versionName = "0.2"
+        ndk { abiFilters += listOf("arm64-v8a", "armeabi-v7a") } // phones only
     }
 
     buildTypes {
@@ -21,6 +22,11 @@ android {
             signingConfig = signingConfigs.getByName("debug") // test build: installable, not for the Play Store
         }
     }
+    androidResources { noCompress += "onnx" }
+    packaging {
+        // The app uses only the library's Java interface.
+        jniLibs.excludes += listOf("**/libsherpa-onnx-c-api.so", "**/libsherpa-onnx-cxx-api.so")
+    }
     compileOptions {
         sourceCompatibility = JavaVersion.VERSION_17
         targetCompatibility = JavaVersion.VERSION_17
@@ -28,4 +34,9 @@ android {
     kotlinOptions {
         jvmTarget = "17"
     }
+}
+
+dependencies {
+    // Speech-to-text. get-speech-files.sh downloads this and the Spanish model.
+    implementation(files("libs/sherpa-onnx.aar"))
 }
