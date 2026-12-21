@@ -13,7 +13,7 @@ android {
         targetSdk = 35
         versionCode = 7
         versionName = "0.7"
-        ndk { abiFilters += listOf("arm64-v8a", "armeabi-v7a") } // phones only
+        ndk { abiFilters += listOf("arm64-v8a", "x86_64") } // phones only
     }
 
     buildTypes {
@@ -22,7 +22,7 @@ android {
             signingConfig = signingConfigs.getByName("debug") // test build: installable, not for the Play Store
         }
     }
-    androidResources { noCompress += "onnx" }
+    androidResources { noCompress += listOf("onnx","wav") }
     packaging {
         // The app uses only the library's Java interface.
         jniLibs.excludes += listOf("**/libsherpa-onnx-c-api.so", "**/libsherpa-onnx-cxx-api.so")
