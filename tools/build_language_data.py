@@ -1,9 +1,9 @@
-"""Builds the app's Spanish level data. Needs: pip install wordfreq simplemma
+"""Builds the app's Spanish word levels. Needs: pip install wordfreq simplemma
 
 words.tsv   word<TAB>level   Level is ESTIMATED from how common the word's base form is.
-chunks.tsv  phrase<TAB>level Every form of the phrases in chunks.txt.
+Run build_dictionary.py afterwards for the phrases, meanings and examples.
 """
-import itertools, pathlib, re
+import pathlib, re
 from collections import defaultdict
 import simplemma, wordfreq
 
@@ -55,18 +55,4 @@ for rank, l in enumerate(sorted(total, key=total.get, reverse=True), 1):
     rows += [(w, lvl) for w in forms[l]]
 (OUT / "words.tsv").write_text("".join(f"{w}\t{n}\n" for w, n in sorted(rows)), encoding="utf-8")
 
-chunks = {}
-for line in (HERE / "chunks.txt").read_text(encoding="utf-8").splitlines():
-    if not line or line[0] == "#":
-        continue
-    level, phrase = line.split(" ", 1)
-    options = []
-    for part in phrase.split():
-        if part[0] == "~":
-            options.append(sorted(forms.get(part[1:], set()) | {part[1:]}))
-        else:
-            options.append(part.split("|"))
-    for combo in itertools.product(*options):
-        chunks.setdefault(" ".join(combo), LEVELS.index(level) + 1)
-(OUT / "chunks.tsv").write_text("".join(f"{c}\t{n}\n" for c, n in sorted(chunks.items())), encoding="utf-8")
-print(len(rows), "word forms,", len(chunks), "phrase forms")
+print(len(rows), "word forms")

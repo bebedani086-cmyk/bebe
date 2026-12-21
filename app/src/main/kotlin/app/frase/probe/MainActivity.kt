@@ -1,12 +1,16 @@
 package app.frase.probe
 
 import android.Manifest
+import android.annotation.SuppressLint
 import android.app.Activity
+import android.app.AlertDialog
+import android.app.Dialog
 import android.content.Intent
 import android.content.pm.PackageManager
 import android.content.res.ColorStateList
 import android.graphics.Color
 import android.graphics.Typeface
+import android.graphics.drawable.ColorDrawable
 import android.graphics.drawable.GradientDrawable
 import android.graphics.drawable.RippleDrawable
 import android.media.projection.MediaProjectionConfig
@@ -17,13 +21,17 @@ import android.os.Bundle
 import android.provider.Settings
 import android.text.SpannableString
 import android.text.style.ForegroundColorSpan
+import android.text.style.StyleSpan
 import android.text.style.UnderlineSpan
 import android.util.TypedValue
 import android.view.Gravity
 import android.view.ViewGroup
+import android.view.Window
 import android.widget.LinearLayout
 import android.widget.ScrollView
 import android.widget.TextView
+import kotlin.math.max
+import kotlin.math.min
 
 /** Pick a level, start or stop the subtitles, and look back at the latest lines. */
 class MainActivity : Activity() {
@@ -31,7 +39,7 @@ class MainActivity : Activity() {
     private lateinit var body: LinearLayout
     private var waitingForOverlay = false
     private var note: String? = null
-    private var highlighter: Highlighter? = null
+    private var allWords = false
 
     private val captureRequest = 7
     private val permRequest = 8
@@ -52,11 +60,8 @@ class MainActivity : Activity() {
             addView(body)
         })
         Thread {
-            val h = Language.highlighter(this)
-            runOnUiThread {
-                highlighter = h
-                if (!isDestroyed) render()
-            }
+            Language.load(this)
+            runOnUiThread { if (!isDestroyed) render() }
         }.start()
     }
 
@@ -142,13 +147,15 @@ class MainActivity : Activity() {
         addLevels()
         addTextSize()
 
+        addStudyList()
+
         val lines = Transcript.lines(this)
         if (lines.isNotEmpty()) {
-            body.addView(label("Recent", 14f, soft, 40))
+            body.addView(label("Recent · tap any word", 14f, soft, 36))
             lines.takeLast(30).reversed().forEach { line ->
                 body.addView(label("", 17f, Color.WHITE, 12).apply {
-                    text = Language.style(line, highlighter, Prefs.level(this@MainActivity))
-                    setTextIsSelectable(true)
+                    text = Language.style(line, Prefs.level(this@MainActivity))
+                    explainOnTap(this, line)
                 })
             }
             body.addView(label("Clear", 15f, soft, 16).apply {
@@ -160,6 +167,7 @@ class MainActivity : Activity() {
                 }
             })
         }
+        addCredits()
     }
 
     private fun addLevels() {
@@ -190,11 +198,89 @@ class MainActivity : Activity() {
         body.addView(row)
         if (level > 0) body.addView(label(LEVELS[level - 1].second, 15f, soft, 10))
 
-        val key = SpannableString("Useful phrase     New word")
-        key.setSpan(ForegroundColorSpan(Language.CHUNK), 0, 13, 0)
-        key.setSpan(UnderlineSpan(), 0, 13, 0)
-        key.setSpan(ForegroundColorSpan(Language.NEW_WORD), 18, key.length, 0)
-        body.addView(label("", 16f, Color.WHITE, 20).apply { text = key })
+        body.addView(label("Colors", 14f, soft, 36))
+        addColor("sin embargo", "a phrase that never changes", Language.FIXED, true)
+        addColor("tengo que", "a phrase whose verb changes", Language.CHANGING, true)
+        addColor("ahorrar", "a word that may be new for you", Language.NEW_WORD, false)
+        addColor("casa", "everything else", Color.WHITE, false)
+        body.addView(label("Tap any word in the subtitles to see what it means.", 15f, soft, 10))
+    }
+
+    private fun addColor(example: String, means: String, color: Int, underline: Boolean) {
+        val s = SpannableString("$example   $means")
+        s.setSpan(ForegroundColorSpan(color), 0, example.length, 0)
+        if (underline) s.setSpan(UnderlineSpan(), 0, example.length, 0)
+        body.addView(label("", 16f, soft, 8).apply { text = s })
+    }
+
+    private fun addStudyList() {
+        val items = StudyList.all(this)
+        body.addView(label("My words" + if (items.isEmpty()) "" else " (${items.size})", 14f, soft, 36))
+        if (items.isEmpty()) body.addView(label("Tap ☆ Save on a word to keep it here.", 15f, soft, 8))
+        items.take(if (allWords) items.size else 5).forEach { item ->
+            val s = SpannableString("${item.text}\n${item.meaning}")
+            val color = if (item.phrase == null) Language.NEW_WORD else Language.phraseColor(Language.loaded?.dictionary?.phrase(item.phrase))
+            s.setSpan(ForegroundColorSpan(color), 0, item.text.length, 0)
+            s.setSpan(StyleSpan(Typeface.BOLD), 0, item.text.length, 0)
+            body.addView(label("", 16f, Color.rgb(215, 218, 226), 12).apply {
+                text = s
+                setOnClickListener { openCard { c -> if (item.phrase == null) c.showWord(item.text) else c.showPhrase(item.phrase, null) } }
+            })
+        }
+        if (items.size > 5) {
+            body.addView(label(if (allWords) "Show fewer" else "Show all ${items.size}", 15f, yellow, 8).apply {
+                gravity = Gravity.CENTER_VERTICAL
+                minHeight = dp(48)
+                setOnClickListener {
+                    allWords = !allWords
+                    render()
+                }
+            })
+        }
+    }
+
+    private fun openCard(fill: (WordCard) -> Unit) {
+        val data = Language.loaded ?: return
+        val dialog = Dialog(this)
+        val card = WordCard(this, data, onClose = { dialog.dismiss() }, onChange = {})
+        fill(card)
+        dialog.requestWindowFeature(Window.FEATURE_NO_TITLE)
+        dialog.setContentView(card.view)
+        dialog.window?.setBackgroundDrawable(ColorDrawable(Color.TRANSPARENT))
+        dialog.window?.setLayout(min(resources.displayMetrics.widthPixels - dp(24), dp(460)), ViewGroup.LayoutParams.WRAP_CONTENT)
+        dialog.setOnDismissListener { render() } // a word may have been saved
+        dialog.show()
+    }
+
+    @SuppressLint("ClickableViewAccessibility")
+    private fun explainOnTap(v: TextView, line: String) {
+        var x = 0f
+        var y = 0f
+        v.setOnTouchListener { _, e ->
+            x = e.x
+            y = e.y
+            false
+        }
+        v.setOnClickListener {
+            val at = v.getOffsetForPosition(x, y).coerceIn(0, max(0, line.length - 1))
+            val h = Language.loaded?.highlighter ?: return@setOnClickListener
+            val word = listOf(at, at - 1, at + 1).firstNotNullOfOrNull { h.wordAt(line, it) } ?: return@setOnClickListener
+            openCard { it.showAt(line, word.start) }
+        }
+    }
+
+    private fun addCredits() {
+        body.addView(label("About the language data", 14f, soft, 40).apply {
+            gravity = Gravity.CENTER_VERTICAL
+            minHeight = dp(48)
+            setOnClickListener {
+                AlertDialog.Builder(this@MainActivity)
+                    .setTitle("Credits")
+                    .setMessage(CREDITS)
+                    .setPositiveButton("Close", null)
+                    .show()
+            }
+        })
     }
 
     private fun addTextSize() {
@@ -228,6 +314,11 @@ class MainActivity : Activity() {
     }
 
     private companion object {
+        const val CREDITS = "Word meanings: Wiktionary (en.wiktionary.org), CC BY-SA 4.0, shortened, collected by github.com/doozan/spanish_data.\n\n" +
+            "Example sentences: Tatoeba (tatoeba.org) and its contributors, CC BY 2.0 FR.\n\n" +
+            "Word levels: estimated from wordfreq by Robyn Speer, CC BY-SA 4.0.\n\n" +
+            "Speech recognition: Kroko ASR by Banafo, running on sherpa-onnx (Apache 2.0)."
+
         val LEVELS = listOf(
             "A1" to "Beginner",
             "A2" to "Elementary: simple everyday Spanish",

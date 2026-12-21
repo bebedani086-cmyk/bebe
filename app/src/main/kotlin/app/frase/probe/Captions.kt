@@ -8,13 +8,16 @@ import android.graphics.Point
 import android.graphics.drawable.GradientDrawable
 import android.graphics.drawable.InsetDrawable
 import android.hardware.display.DisplayManager
+import android.media.AudioManager
 import android.os.Build
 import android.os.Handler
 import android.os.Looper
 import android.text.SpannableStringBuilder
+import android.text.style.BackgroundColorSpan
 import android.util.TypedValue
 import android.view.Display
 import android.view.Gravity
+import android.view.KeyEvent
 import android.view.MotionEvent
 import android.view.View
 import android.view.ViewConfiguration
@@ -28,7 +31,7 @@ import kotlin.math.min
 
 /**
  * Two caption lines near the bottom of the video, like ordinary subtitles. Invisible when nobody speaks.
- * Drag to move. Touch or point at them for a gear that opens the settings. Main thread only.
+ * Drag to move. Tap a word to see what it means; the gear beside them opens the settings. Main thread only.
  */
 class Captions(private val ctx: Service, private val onStop: () -> Unit) {
 
@@ -119,6 +122,21 @@ class Captions(private val ctx: Service, private val onStop: () -> Unit) {
         setVisible(gear, false)
     }
 
+    private var card: WordCard? = null
+    private var tapped: IntRange? = null
+    private var waiting: (() -> Unit)? = null
+    private var pausedVideo = false
+    private val audio = ctx.getSystemService(AudioManager::class.java)
+    private val checkPaused = Runnable { pausedVideo = card != null && !audio.isMusicActive }
+
+    /** True while Frase's own screen is open, so the captions don't sit on its buttons. */
+    var covered = SubtitleService.appOpen
+        set(value) {
+            field = value
+            if (value) closeCard()
+            setVisible(caption, caption.visibility == View.VISIBLE)
+        }
+
     init {
         makeTouchable()
         applySize()
@@ -129,6 +147,10 @@ class Captions(private val ctx: Service, private val onStop: () -> Unit) {
     /** Shows the sentence so far. Only its last two lines are visible, and a full line never re-wraps. */
     fun show(text: CharSequence, done: Boolean, clearAfterMs: Long) {
         if (failed) return
+        if (card != null) { // hold the caption still while a word is being read about
+            waiting = { show(text, done, clearAfterMs) }
+            return
+        }
         applySize()
         val lines = wrap(text)
         if (lines.isEmpty()) return
@@ -140,7 +162,8 @@ class Captions(private val ctx: Service, private val onStop: () -> Unit) {
 
     private fun wrap(text: CharSequence): List<CharSequence> {
         val room = captionWidth - caption.paddingLeft - caption.paddingRight - dp(2)
-        return Lines.wrap(text.toString()) { caption.paint.measureText(it) <= room }
+        val phrases = Language.loaded?.highlighter?.phrases(text.toString()).orEmpty().map { it.start until it.end }
+        return Lines.wrap(text.toString(), phrases) { caption.paint.measureText(it) <= room }
             .map { text.subSequence(it.first, it.last + 1) }
     }
 
@@ -161,6 +184,7 @@ class Captions(private val ctx: Service, private val onStop: () -> Unit) {
     }
 
     private fun resize(steps: Int) {
+        closeCard()
         Prefs.changeTextSize(ctx, steps)
         applySize()
         if (speaking) put(lastTwo(wrap(sentence)), 5000) else hint("Subtítulos", 3000)
@@ -169,7 +193,7 @@ class Captions(private val ctx: Service, private val onStop: () -> Unit) {
 
     /** A short message for when there is no speech to show. [ms] 0 keeps it until something replaces it. */
     fun hint(text: String, ms: Long) {
-        if (speaking || failed) return
+        if (speaking || failed || card != null) return
         applySize()
         put(text, ms)
     }
@@ -210,13 +234,6 @@ class Captions(private val ctx: Service, private val onStop: () -> Unit) {
         }
     }
 
-    /** True while Frase's own screen is open, so the captions don't sit on its buttons. */
-    var covered = SubtitleService.appOpen
-        set(value) {
-            field = value
-            setVisible(caption, caption.visibility == View.VISIBLE)
-        }
-
     /** Shows the gear for a while. */
     fun showGear(ms: Long) {
         setVisible(gear, true)
@@ -226,6 +243,7 @@ class Captions(private val ctx: Service, private val onStop: () -> Unit) {
 
     private fun toggleSettings() {
         val open = settings.visibility == View.GONE
+        closeCard()
         if (open) markLevel()
         setVisible(settings, open)
         showGear(if (open) SETTINGS_MS else GEAR_MS)
@@ -233,9 +251,10 @@ class Captions(private val ctx: Service, private val onStop: () -> Unit) {
 
     private fun setLevel(level: Int) {
         Prefs.setLevel(ctx, level)
+        closeCard()
         markLevel()
         if (speaking) {
-            sentence = Language.style(sentence.toString(), Language.loaded, level)
+            sentence = Language.style(sentence.toString(), level)
             lastLine = null
             put(lastTwo(wrap(sentence)), 5000)
         }
@@ -248,13 +267,116 @@ class Captions(private val ctx: Service, private val onStop: () -> Unit) {
             val chosen = level == i + 1
             b.isSelected = chosen
             b.setTextColor(if (chosen) Color.rgb(16, 18, 24) else Color.WHITE)
-            b.background = box(if (chosen) Language.CHUNK else BUTTON, 22)
+            b.background = box(if (chosen) Language.FIXED else BUTTON, 22)
         }
     }
 
     fun remove() {
+        waiting = null
+        closeCard()
         main.removeCallbacksAndMessages(null)
         runCatching { wm.removeView(root) }
+    }
+
+    /* ── Tapping a word ── */
+
+    private fun explain(x: Float, y: Float) {
+        val data = Language.loaded ?: return
+        if (!speaking || failed || caption.visibility == View.GONE) return
+        val at = IntArray(2).also { caption.getLocationOnScreen(it) }
+        val inX = x - at[0]
+        val inY = y - at[1]
+        if (inX < 0 || inY < 0 || inX > caption.width || inY > caption.height) return
+        val text = caption.text.toString()
+        val position = caption.getOffsetForPosition(inX, inY).coerceIn(0, max(0, text.length - 1))
+        // A tap just beside a word still counts as that word.
+        val word = listOf(position, position - 1, position + 1).firstNotNullOfOrNull { data.highlighter.wordAt(text, it) } ?: return
+        val phrase = data.highlighter.phrases(text).firstOrNull { word.start >= it.start && word.start < it.end }
+        val range = (phrase?.start ?: word.start) until (phrase?.end ?: word.end)
+        if (range == tapped) { // a second tap on the same word closes it
+            closeCard()
+            return
+        }
+        val first = card == null
+        if (!first) card?.let { runCatching { wm.removeViewImmediate(it.view) } }
+        settings.visibility = View.GONE
+        main.removeCallbacks(hideCaption)
+        tapped = range
+        val shown = SpannableStringBuilder(caption.text)
+        shown.getSpans(0, shown.length, BackgroundColorSpan::class.java).forEach { shown.removeSpan(it) }
+        shown.setSpan(BackgroundColorSpan(Color.argb(110, 255, 255, 255)), range.first, range.last + 1, 0)
+        caption.text = shown
+        val c = WordCard(ctx, data, onClose = { closeCard() }, onChange = { placeCard() })
+        card = c
+        c.showAt(text, word.start)
+        c.view.setOnTouchListener { _, e ->
+            // A touch anywhere else closes the card, except on the captions, which handle their own taps.
+            if (e.actionMasked == MotionEvent.ACTION_OUTSIDE && !touchesCaptions(e.rawX, e.rawY)) closeCard()
+            false
+        }
+        if (first) pauseVideo()
+        main.post { placeCard() } // after the captions have settled
+    }
+
+    private fun touchesCaptions(x: Float, y: Float): Boolean {
+        val at = IntArray(2).also { root.getLocationOnScreen(it) }
+        return x >= at[0] && x <= at[0] + root.width && y >= at[1] && y <= at[1] + root.height
+    }
+
+    /** Puts the card where there is most room: usually under a YouTube video, or above the captions. */
+    private fun placeCard() {
+        val c = card ?: return
+        val s = screen()
+        val width = min(s.x - dp(20), dp(440))
+        c.view.measure(
+            View.MeasureSpec.makeMeasureSpec(width, View.MeasureSpec.EXACTLY),
+            View.MeasureSpec.makeMeasureSpec(0, View.MeasureSpec.UNSPECIFIED),
+        )
+        val bottom = s.y - params.y
+        val top = bottom - max(root.height, caption.height)
+        val above = top - statusBar() - dp(6)
+        val below = s.y - bottom - dp(6) - dp(28)
+        val under = below >= min(c.view.measuredHeight, above) && below >= dp(160)
+        val height = min(c.view.measuredHeight, if (under) below else above)
+        val p = WindowManager.LayoutParams().apply {
+            copyFrom(params)
+            flags = flags or WindowManager.LayoutParams.FLAG_WATCH_OUTSIDE_TOUCH or WindowManager.LayoutParams.FLAG_NOT_TOUCH_MODAL
+            gravity = Gravity.TOP or Gravity.CENTER_HORIZONTAL
+            this.width = width
+            this.height = height
+            y = if (under) bottom + dp(6) else top - dp(6) - height
+        }
+        if (c.view.isAttachedToWindow) wm.updateViewLayout(c.view, p) else if (c.view.parent == null) wm.addView(c.view, p)
+    }
+
+    private fun closeCard() {
+        val c = card ?: return
+        card = null
+        tapped = null
+        runCatching { wm.removeViewImmediate(c.view) }
+        caption.text = SpannableStringBuilder(caption.text).apply {
+            getSpans(0, length, BackgroundColorSpan::class.java).forEach { removeSpan(it) }
+        }
+        main.postDelayed(hideCaption, 3000)
+        waiting?.let {
+            waiting = null
+            it()
+        }
+        main.removeCallbacks(checkPaused)
+        if (pausedVideo) mediaKey(KeyEvent.KEYCODE_MEDIA_PLAY)
+        pausedVideo = false
+    }
+
+    /** Asks the video app to pause. Not every app listens, so only press play again later if it really stopped. */
+    private fun pauseVideo() {
+        if (!audio.isMusicActive) return
+        mediaKey(KeyEvent.KEYCODE_MEDIA_PAUSE)
+        main.postDelayed(checkPaused, 900)
+    }
+
+    private fun mediaKey(code: Int) {
+        audio.dispatchMediaKeyEvent(KeyEvent(KeyEvent.ACTION_DOWN, code))
+        audio.dispatchMediaKeyEvent(KeyEvent(KeyEvent.ACTION_UP, code))
     }
 
     /* ── Position ── */
@@ -271,6 +393,7 @@ class Captions(private val ctx: Service, private val onStop: () -> Unit) {
 
     /** Puts the captions where they belong for this kind of video. Call after the phone is turned. */
     fun place() {
+        closeCard()
         val s = screen()
         val spot = spot()
         val normal = when (spot) {
@@ -320,13 +443,21 @@ class Captions(private val ctx: Service, private val onStop: () -> Unit) {
                 }
                 MotionEvent.ACTION_MOVE -> {
                     val moved = e.rawY - touchY
-                    if (abs(moved) > slop) dragging = true
+                    if (!dragging && abs(moved) > slop) {
+                        dragging = true
+                        closeCard()
+                    }
                     if (dragging) {
                         params.y = (startY - moved.toInt()).coerceIn(0, max(0, screen().y - dp(60)))
                         update()
                     }
                 }
-                MotionEvent.ACTION_UP -> if (dragging) Prefs.setHeight(ctx, spot(), params.y) else showGear(GEAR_MS)
+                MotionEvent.ACTION_UP -> if (dragging) {
+                    Prefs.setHeight(ctx, spot(), params.y)
+                } else {
+                    explain(e.rawX, e.rawY)
+                    if (settings.visibility == View.GONE) showGear(GEAR_MS)
+                }
             }
             true
         }

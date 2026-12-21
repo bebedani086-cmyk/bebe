@@ -168,10 +168,10 @@ class SubtitleService : Service() {
     private fun transcribe() {
         var engine: SpanishEngine? = null
         try {
-            val highlighter = Language.highlighter(this)
+            Language.load(this)
             engine = SpanishEngine(assets) { text, done ->
                 if (done) Transcript.add(this, text)
-                val styled = Language.style(text, highlighter, Prefs.level(this))
+                val styled = Language.style(text, Prefs.level(this))
                 main.post { captions?.show(styled, done, CLEAR_AFTER_MS) }
             }
             queue.clear() // skip what played while loading, so subtitles start in time with the video

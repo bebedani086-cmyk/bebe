@@ -1,0 +1,95 @@
+de :: preposition :: of, from; about; shows who owns something :: El coche de mi hermano es rojo. :: My brother's car is red.
+que :: connecting word :: that, which, who; than :: Creo que tienes razón. :: I think that you're right.
+la :: article, pronoun :: the (feminine); as a pronoun: her, it :: La casa es muy grande. :: The house is very big.
+el :: article :: the (masculine) :: El tren sale a las ocho. :: The train leaves at eight.
+los :: article, pronoun :: the (masculine plural); as a pronoun: them :: Los niños juegan en el parque. :: The children play in the park.
+las :: article, pronoun :: the (feminine plural); as a pronoun: them :: Las tiendas ya están cerradas. :: The stores are already closed.
+lo :: pronoun, article :: it, him; "the ... thing" before an adjective: lo mejor = the best thing :: No lo sé. :: I don't know it.
+le :: pronoun :: to him, to her, to you (formal) :: Le di el libro ayer. :: I gave him the book yesterday.
+les :: pronoun :: to them, to you all :: Les conté la verdad. :: I told them the truth.
+me :: pronoun :: me, to me; myself :: ¿Me puedes ayudar? :: Can you help me?
+te :: pronoun :: you, to you; yourself (informal) :: Te llamo mañana. :: I'll call you tomorrow.
+se :: pronoun :: himself, herself, itself, themselves; also "one" or "people" in general :: Aquí se habla español. :: Spanish is spoken here.
+nos :: pronoun :: us, to us; ourselves; each other :: Nos vemos mañana. :: See you tomorrow.
+y :: conjunction :: and :: Quiero pan y queso. :: I want bread and cheese.
+e :: conjunction :: and (used instead of "y" before an i sound) :: Habla francés e inglés. :: She speaks French and English.
+o :: conjunction :: or :: ¿Quieres té o café? :: Do you want tea or coffee?
+u :: conjunction :: or (used instead of "o" before an o sound) :: Hay siete u ocho personas. :: There are seven or eight people.
+a :: preposition :: to, at; also goes before a person who receives the action :: Vamos a la playa. :: We're going to the beach.
+al :: a + el :: to the, at the :: Voy al mercado. :: I'm going to the market.
+del :: de + el :: of the, from the :: Vengo del trabajo. :: I'm coming from work.
+en :: preposition :: in, on, at :: Las llaves están en la mesa. :: The keys are on the table.
+por :: preposition :: for, because of; through; by :: Gracias por tu ayuda. :: Thanks for your help.
+para :: preposition :: for; in order to :: Este regalo es para ti. :: This gift is for you.
+con :: preposition :: with :: Vivo con mis padres. :: I live with my parents.
+un :: article :: a, an, one (masculine) :: Tengo un perro. :: I have a dog.
+una :: article :: a, an, one (feminine) :: Es una buena idea. :: It's a good idea.
+unos :: article :: some, a few; about (with numbers) :: Compré unos zapatos. :: I bought some shoes.
+unas :: article :: some, a few; about (with numbers) :: Necesito unas horas más. :: I need a few more hours.
+no :: adverb :: no, not :: No quiero salir hoy. :: I don't want to go out today.
+sí :: adverb, pronoun :: yes; also "oneself" after a preposition :: Sí, me gusta mucho. :: Yes, I like it a lot.
+si :: conjunction :: if, whether :: Si llueve, nos quedamos en casa. :: If it rains, we'll stay home.
+pero :: conjunction :: but :: Es caro, pero me gusta. :: It's expensive, but I like it.
+mi :: possessive :: my :: Mi madre es médica. :: My mother is a doctor.
+mis :: possessive :: my (more than one thing) :: Mis amigos viven cerca. :: My friends live nearby.
+tu :: possessive :: your (informal) :: ¿Cuál es tu nombre? :: What's your name?
+tus :: possessive :: your (informal, more than one thing) :: ¿Dónde están tus llaves? :: Where are your keys?
+tú :: pronoun :: you (informal) :: Tú sabes la respuesta. :: You know the answer.
+su :: possessive :: his, her, its, their; your (formal) :: Ana perdió su teléfono. :: Ana lost her phone.
+sus :: possessive :: his, her, its, their, your (more than one thing) :: Vino con sus hijos. :: He came with his children.
+mí :: pronoun :: me (after a preposition) :: Esto es para mí. :: This is for me.
+yo :: pronoun :: I :: Yo pago la cena. :: I'll pay for dinner.
+él :: pronoun :: he, him :: Él trabaja en un banco. :: He works at a bank.
+ella :: pronoun :: she, her :: Ella canta muy bien. :: She sings very well.
+ellos :: pronoun :: they, them :: Ellos llegaron tarde. :: They arrived late.
+ellas :: pronoun :: they, them (all female) :: Ellas son hermanas. :: They are sisters.
+nosotros :: pronoun :: we, us :: Nosotros vamos en coche. :: We're going by car.
+usted :: pronoun :: you (formal) :: ¿Usted habla inglés? :: Do you speak English?
+ustedes :: pronoun :: you all :: ¿Ustedes son de aquí? :: Are you all from here?
+este :: demonstrative :: this (masculine) :: Este libro es muy bueno. :: This book is very good.
+esta :: demonstrative :: this (feminine) :: Esta noche hay una fiesta. :: There's a party tonight.
+esto :: pronoun :: this (thing) :: ¿Qué es esto? :: What is this?
+estos :: demonstrative :: these (masculine) :: Estos zapatos son cómodos. :: These shoes are comfortable.
+estas :: demonstrative :: these (feminine) :: Estas flores son para ti. :: These flowers are for you.
+ese :: demonstrative :: that (masculine) :: Ese hombre es mi tío. :: That man is my uncle.
+esa :: demonstrative :: that (feminine) :: Esa película es muy larga. :: That movie is very long.
+eso :: pronoun :: that (thing) :: Eso no es verdad. :: That isn't true.
+esos :: demonstrative :: those (masculine) :: Esos niños son mis primos. :: Those children are my cousins.
+esas :: demonstrative :: those (feminine) :: Esas casas son nuevas. :: Those houses are new.
+aquel :: demonstrative :: that ... over there (masculine) :: Aquel edificio es el museo. :: That building over there is the museum.
+aquella :: demonstrative :: that ... over there (feminine) :: Aquella montaña es muy alta. :: That mountain over there is very high.
+muy :: adverb :: very :: Estoy muy cansado. :: I'm very tired.
+más :: adverb :: more, most; plus :: Necesito más tiempo. :: I need more time.
+menos :: adverb :: less, least; minus; except :: Hoy hace menos frío. :: It's less cold today.
+hay :: verb (haber) :: there is, there are :: Hay mucha gente en la calle. :: There are a lot of people in the street.
+había :: verb (haber) :: there was, there were; had (before another verb) :: Había un gato en el jardín. :: There was a cat in the garden.
+he :: verb (haber) :: have (before another verb): he comido = I have eaten :: Ya he terminado. :: I have already finished.
+has :: verb (haber) :: have (before another verb): has comido = you have eaten :: ¿Has visto mis gafas? :: Have you seen my glasses?
+ha :: verb (haber) :: has (before another verb): ha comido = he or she has eaten :: Ella ha llegado temprano. :: She has arrived early.
+hemos :: verb (haber) :: have (before another verb): hemos comido = we have eaten :: Hemos perdido el tren. :: We have missed the train.
+han :: verb (haber) :: have (before another verb): han comido = they have eaten :: Han cambiado la hora. :: They have changed the time.
+qué :: question word :: what; how (in exclamations): ¡qué bonito! :: ¿Qué quieres comer? :: What do you want to eat?
+como :: conjunction, verb :: like, as; since; also "I eat" (from comer) :: Es alto como su padre. :: He's tall like his father.
+cómo :: question word :: how :: ¿Cómo estás? :: How are you?
+cuándo :: question word :: when :: ¿Cuándo llegas? :: When do you arrive?
+dónde :: question word :: where :: ¿Dónde vives? :: Where do you live?
+quién :: question word :: who :: ¿Quién es ella? :: Who is she?
+cuál :: question word :: which, what :: ¿Cuál prefieres? :: Which one do you prefer?
+ya :: adverb :: already, now; right away :: Ya son las diez. :: It's already ten o'clock.
+cada :: determiner :: each, every :: Cada día aprendo algo nuevo. :: Every day I learn something new.
+otro :: determiner, pronoun :: another, other :: Quiero otro café. :: I want another coffee.
+otra :: determiner, pronoun :: another, other (feminine) :: ¿Tienes otra idea? :: Do you have another idea?
+otros :: determiner, pronoun :: other, others :: Hay otros caminos. :: There are other ways.
+otras :: determiner, pronoun :: other, others (feminine) :: Hablemos de otras cosas. :: Let's talk about other things.
+todo :: determiner, pronoun :: all, everything :: Todo está listo. :: Everything is ready.
+todos :: determiner, pronoun :: all, everyone :: Todos quieren ir. :: Everyone wants to go.
+mucho :: adverb, adjective :: a lot, much :: Te quiero mucho. :: I love you a lot.
+gran :: adjective :: great; big (short form of "grande", before a noun) :: Es un gran actor. :: He's a great actor.
+sólo :: adverb :: only, just (also written "solo") :: Sólo tengo cinco minutos. :: I only have five minutes.
+tan :: adverb :: so, as :: No es tan difícil. :: It's not so difficult.
+cuyo :: possessive :: whose :: Es un pueblo cuyo nombre no recuerdo. :: It's a town whose name I don't remember.
+fue :: verb (ser, ir) :: was, from ser; or went, from ir :: La fiesta fue muy divertida. :: The party was a lot of fun.
+fui :: verb (ser, ir) :: I was, from ser; or I went, from ir :: Ayer fui al cine. :: I went to the movies yesterday.
+fueron :: verb (ser, ir) :: they were, from ser; or they went, from ir :: Fueron a la playa el domingo. :: They went to the beach on Sunday.
+di :: verb (dar, decir) :: I gave, from dar; or say! tell!, from decir :: Le di las gracias. :: I thanked him.
+vale :: verb (valer), expression :: it's worth, it costs; in Spain also "OK" :: ¿Cuánto vale esta camisa? :: How much is this shirt?

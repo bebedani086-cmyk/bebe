@@ -1,0 +1,321 @@
+# LEVEL :: pattern :: dictionary form :: meaning :: explanation
+# ~verb = any form of the verb.  a/b = either word.  +inf = only when an infinitive follows.
+A1 :: por favor :: por favor :: please :: Goes at the start or end of any request.
+A1 :: muchas gracias :: muchas gracias :: thank you very much :: Stronger than just "gracias".
+A1 :: de nada :: de nada :: you're welcome :: The usual answer to "gracias".
+A1 :: buenos días :: buenos días :: good morning :: Used until about midday.
+A1 :: buenas tardes :: buenas tardes :: good afternoon :: Used from midday until it gets dark.
+A1 :: buenas noches :: buenas noches :: good evening, good night :: Used both to greet and to say goodbye at night.
+A1 :: por supuesto :: por supuesto :: of course :: A strong, friendly yes.
+A1 :: lo siento :: lo siento :: I'm sorry :: For apologizing or showing sympathy. Literally "I feel it".
+A1 :: qué tal :: ¿qué tal? :: how are you? how's it going? :: An informal greeting. Also asks how something was: ¿Qué tal la película?
+A1 :: un poco de :: un poco de :: a little, some :: Goes before a noun you can't count: un poco de agua.
+A1 :: un poco :: un poco :: a little, a bit :: Softens an adjective or verb: un poco cansado.
+A1 :: me/te/le/nos/les gusta/gustan :: gustar :: to like :: Works backwards from English: the thing liked is the subject. Me gusta el café = coffee pleases me.
+A1 :: ~tener hambre :: tener hambre :: to be hungry :: Spanish "has" hunger instead of "being" hungry.
+A1 :: ~tener sed :: tener sed :: to be thirsty :: Spanish "has" thirst instead of "being" thirsty.
+A1 :: ~tener sueño :: tener sueño :: to be sleepy :: Spanish "has" sleepiness instead of "being" sleepy.
+A1 :: ~tener frío :: tener frío :: to be cold (a person) :: Only for how a person feels. For the weather, use hace frío.
+A1 :: ~tener calor :: tener calor :: to be hot (a person) :: Only for how a person feels. For the weather, use hace calor.
+A1 :: por la mañana :: por la mañana :: in the morning :: In Latin America you will also hear en la mañana.
+A1 :: por la tarde :: por la tarde :: in the afternoon :: In Latin America you will also hear en la tarde.
+A1 :: por la noche :: por la noche :: at night, in the evening :: In Latin America you will also hear en la noche.
+A1 :: todos los días :: todos los días :: every day :: Literally "all the days".
+A1 :: hay que :: hay que :: you have to, one must :: A rule for people in general, not one person. Followed by an infinitive: hay que comer.
+A1 :: ~tener que :: tener que :: to have to :: Says something is necessary. Only "tener" changes (tengo que, tuvimos que), then an infinitive.
+A1 :: ~ir a +inf :: ir a + verb :: to be going to (do something) :: The everyday way to talk about the future. Only "ir" changes: voy a comer, van a salir.
+A1 :: cerca de :: cerca de :: near, close to :: Also means "about" with numbers: cerca de cien personas.
+A1 :: lejos de :: lejos de :: far from :: The opposite of cerca de.
+A1 :: al lado de :: al lado de :: next to, beside :: Literally "at the side of".
+A1 :: hasta luego :: hasta luego :: see you later, bye :: A normal goodbye, even if you won't meet again soon.
+A1 :: hasta mañana :: hasta mañana :: see you tomorrow :: Used when you will meet the next day.
+A1 :: fin de semana :: fin de semana :: weekend :: Literally "end of week".
+A1 :: qué hora es :: ¿qué hora es? :: what time is it? :: The answer starts with es la una or son las...
+A1 :: me/te/se ~llamar :: llamarse :: to be called, someone's name is :: Literally "I call myself": me llamo Ana.
+A1 :: está bien :: está bien :: it's fine, OK :: Shows you agree or accept something.
+A1 :: a veces :: a veces :: sometimes :: Its place in the sentence is flexible.
+A1 :: claro que sí :: claro que sí :: of course, yes :: A warm, strong yes. The opposite is claro que no.
+A1 :: mucho gusto :: mucho gusto :: nice to meet you :: Said when you meet someone for the first time.
+A1 :: por qué :: ¿por qué? :: why? :: Two words when it asks a question. Porque, one word, means "because".
+A2 :: ~tener ganas de :: tener ganas de :: to feel like, to want to :: Followed by an infinitive or a noun: tengo ganas de salir.
+A2 :: ~tener miedo :: tener miedo :: to be afraid :: Add "de" or "a" for what you fear: tengo miedo de caer.
+A2 :: ~tener razón :: tener razón :: to be right :: Only for people. For facts, use es verdad or es correcto.
+A2 :: ~tener prisa :: tener prisa :: to be in a hurry :: In Latin America you will also hear estar apurado.
+A2 :: ~tener cuidado :: tener cuidado :: to be careful :: Ten cuidado is a common warning. Add "con" for the danger.
+A2 :: ~tener suerte :: tener suerte :: to be lucky :: Spanish "has" luck instead of "being" lucky.
+A2 :: ~acabar de +inf :: acabar de + verb :: to have just (done something) :: For something that happened a moment ago: acabo de llegar = I just arrived.
+A2 :: ~volver a +inf :: volver a + verb :: to (do something) again :: Volver a leer = to read again. Same idea as otra vez.
+A2 :: ~empezar a +inf :: empezar a + verb :: to start to (do something) :: Only "empezar" changes. Comenzar a means the same.
+A2 :: ~dejar de +inf :: dejar de + verb :: to stop (doing something) :: Dejó de fumar = he stopped smoking.
+A2 :: ~terminar de +inf :: terminar de + verb :: to finish (doing something) :: Only "terminar" changes; the next verb stays an infinitive.
+A2 :: ~tratar de +inf :: tratar de + verb :: to try to :: Means the same as intentar, which needs no "de".
+A2 :: ~hacer falta :: hacer falta :: to be needed, to be missing :: Works like gustar: me hace falta tiempo = I need time.
+A2 :: ~hacer frío :: hacer frío :: to be cold (weather) :: For weather and places. For people, use tener frío.
+A2 :: ~hacer calor :: hacer calor :: to be hot (weather) :: For weather and places. For people, use tener calor.
+A2 :: hace mucho tiempo :: hace mucho tiempo :: a long time ago :: Hace + time = that much time ago.
+A2 :: hace poco :: hace poco :: not long ago, recently :: Short for hace poco tiempo.
+A2 :: hace años :: hace años :: years ago :: Hace + time = that much time ago.
+A2 :: de vez en cuando :: de vez en cuando :: from time to time :: Less often than a veces.
+A2 :: por ejemplo :: por ejemplo :: for example :: Used just like in English.
+A2 :: por eso :: por eso :: that's why, so :: Points back to the reason you just gave.
+A2 :: por fin :: por fin :: finally, at last :: Shows relief after waiting.
+A2 :: al final :: al final :: in the end, at the end :: How things turned out. Por fin shows relief instead.
+A2 :: al principio :: al principio :: at first, at the beginning :: Often followed later by a change: al principio no me gustaba...
+A2 :: de repente :: de repente :: suddenly :: Very common in stories. In some countries it also means "maybe".
+A2 :: en serio :: en serio :: seriously, really :: ¿En serio? shows surprise, like "Really?".
+A2 :: de verdad :: de verdad :: really, truly :: ¿De verdad? = Really? As a description: real, un amigo de verdad.
+A2 :: sobre todo :: sobre todo :: above all, especially :: Points out the most important thing.
+A2 :: más o menos :: más o menos :: more or less, so-so :: Also a common answer to ¿Qué tal?
+A2 :: tal vez :: tal vez :: maybe, perhaps :: Same as quizás. Often followed by the subjunctive.
+A2 :: a lo mejor :: a lo mejor :: maybe, probably :: Informal. Unlike tal vez, it uses the normal (indicative) verb.
+A2 :: en punto :: en punto :: exactly, sharp (time) :: A las tres en punto = at three o'clock sharp.
+A2 :: antes de :: antes de :: before :: Followed by a noun or an infinitive: antes de comer.
+A2 :: después de :: después de :: after :: Followed by a noun or an infinitive: después de comer.
+A2 :: además de :: además de :: besides, as well as :: Adds one more thing. Además alone means "also, what's more".
+A2 :: a través de :: a través de :: through, by means of :: For moving through a place or doing something by some means.
+A2 :: en vez de :: en vez de :: instead of :: Same as en lugar de.
+A2 :: en lugar de :: en lugar de :: instead of :: Same as en vez de.
+A2 :: para siempre :: para siempre :: forever :: Literally "for always".
+A2 :: otra vez :: otra vez :: again :: Literally "another time".
+A2 :: una vez :: una vez :: once :: Dos veces = twice, tres veces = three times.
+A2 :: ya no :: ya no :: not anymore, no longer :: Something was true before but isn't now: ya no vivo aquí.
+A2 :: todavía no :: todavía no :: not yet :: The opposite of ya (already).
+A2 :: ni siquiera :: ni siquiera :: not even :: Makes a negative stronger: ni siquiera me saludó.
+A2 :: lo mismo :: lo mismo :: the same (thing) :: For an idea or action, not a specific object.
+A2 :: lo que pasa es que :: lo que pasa es que :: the thing is that :: Introduces an explanation or excuse.
+A2 :: no pasa nada :: no pasa nada :: it's OK, no problem :: Calms someone down or accepts an apology.
+A2 :: qué pasa :: ¿qué pasa? :: what's happening? what's wrong? :: With friends it can also be a greeting.
+A2 :: qué te parece :: ¿qué te parece? :: what do you think? :: Asks for an opinion about something specific.
+A2 :: me/te/le/nos/les parece que :: parecer que :: it seems (to me) that, I think that :: Works like gustar: me parece que sí = I think so.
+A2 :: me/te/le/nos/les duele/duelen :: doler :: to hurt :: Works like gustar: me duele la cabeza = my head hurts.
+A2 :: me/te/le/nos/les encanta/encantan :: encantar :: to love (a thing or activity) :: Works like gustar, but stronger. For loving people, use querer or amar.
+A2 :: ~estar de acuerdo :: estar de acuerdo :: to agree :: Add "con" for the person: estoy de acuerdo contigo.
+A2 :: de acuerdo :: de acuerdo :: OK, agreed :: On its own it accepts a plan.
+A2 :: ~ir de compras :: ir de compras :: to go shopping :: For shopping as an activity. For groceries: hacer la compra.
+A2 :: ~dar un paseo :: dar un paseo :: to go for a walk :: Literally "to give a walk".
+A2 :: ~hacer cola :: hacer cola :: to stand in line :: Also hacer fila in Latin America.
+A2 :: ~hacer ejercicio :: hacer ejercicio :: to exercise :: Physical exercise. School exercises are hacer ejercicios.
+A2 :: ~echar de menos :: echar de menos :: to miss (someone or something) :: Common in Spain. Latin America usually says extrañar.
+A2 :: cada vez más :: cada vez más :: more and more :: Shows something is increasing: cada vez más caro.
+A2 :: cada vez menos :: cada vez menos :: less and less :: Shows something is decreasing.
+A2 :: a tiempo :: a tiempo :: on time, in time :: Llegar a tiempo = to arrive on time.
+A2 :: por lo menos :: por lo menos :: at least :: Same as al menos.
+A2 :: al menos :: al menos :: at least :: Same as por lo menos.
+A2 :: desde hace :: desde hace :: for (a period until now) :: Uses the present tense: vivo aquí desde hace dos años = I've lived here for two years.
+A2 :: me/te/se/nos ~llevar bien :: llevarse bien :: to get along well :: Add "con" for the person: me llevo bien con ella.
+A2 :: me/te/se/nos ~llevar mal :: llevarse mal :: to get along badly :: Add "con" for the person.
+A2 :: a ver :: a ver :: let's see :: Used to start looking at or thinking about something. Sounds just like haber.
+A2 :: es que :: es que :: it's just that, the thing is :: Softens a reason or an excuse: es que no tengo tiempo.
+A2 :: lo que :: lo que :: what, the thing that :: For an idea, not a specific object: lo que quiero = what I want.
+A2 :: así que :: así que :: so :: Introduces the result: llovía, así que me quedé en casa.
+A2 :: o sea :: o sea :: I mean, in other words :: Very common in speech, to explain or as a filler.
+A2 :: para que :: para que :: so that :: Always followed by the subjunctive: para que entiendas.
+A2 :: darse prisa :: darse prisa :: to hurry up :: Date prisa = hurry up. Latin America also says apúrate.
+B1 :: me/te/se/nos ~dar cuenta de que :: darse cuenta de que :: to realize that :: The whole phrase means "realize". Realizar is a false friend: it means to carry out.
+B1 :: me/te/se/nos ~dar cuenta de :: darse cuenta de :: to realize, to notice (something) :: The verb and the pronoun change together: me doy, te das, se dio cuenta.
+B1 :: me/te/se/nos ~dar cuenta :: darse cuenta :: to realize, to notice :: The verb and the pronoun change together: me doy, te das, se dio cuenta. Literally "to give oneself account".
+B1 :: darse cuenta :: darse cuenta :: to realize, to notice :: Literally "to give oneself account".
+B1 :: ~estar a punto de :: estar a punto de :: to be about to :: Something will happen in a moment. Followed by an infinitive.
+B1 :: a punto de :: a punto de :: about to, on the verge of :: Followed by an infinitive.
+B1 :: ~llevar a cabo :: llevar a cabo :: to carry out :: For plans, projects and studies. A little formal.
+B1 :: ~tener en cuenta :: tener en cuenta :: to take into account, to keep in mind :: Tomar en cuenta means the same in Latin America.
+B1 :: ~tener sentido :: tener sentido :: to make sense :: Spanish "has" sense instead of "making" it.
+B1 :: ~tener que ver con :: tener que ver con :: to have to do with :: Says two things are related. No tiene nada que ver = it's unrelated.
+B1 :: ~valer la pena :: valer la pena :: to be worth it :: Followed by an infinitive: vale la pena esperar. Literally "to be worth the sorrow".
+B1 :: ~merecer la pena :: merecer la pena :: to be worth it :: Same as valer la pena. More common in Spain.
+B1 :: ~hacer caso :: hacer caso :: to pay attention, to listen to (advice) :: Hazme caso = listen to me, do what I say.
+B1 :: ~hacer daño :: hacer daño :: to hurt, to harm :: For people, or for food that makes you feel bad.
+B1 :: ~echar una mano :: echar una mano :: to lend a hand, to help :: Informal. Dar una mano is common in Latin America.
+B1 :: ~echar un vistazo :: echar un vistazo :: to take a look :: A quick look, not a careful one.
+B1 :: ~dar igual :: dar igual :: to not matter, to be all the same :: Works like gustar: me da igual = I don't mind.
+B1 :: ~dar miedo :: dar miedo :: to be scary, to frighten :: Works like gustar: me da miedo = it scares me.
+B1 :: ~dar vergüenza :: dar vergüenza :: to make someone embarrassed :: Works like gustar: me da vergüenza. Embarazada is a false friend: it means pregnant.
+B1 :: ~dar pena :: dar pena :: to make someone sad or sorry :: In Mexico and Central America it often means to feel embarrassed.
+B1 :: ~dar las gracias :: dar las gracias :: to thank :: Literally "to give the thanks".
+B1 :: ~dar una vuelta :: dar una vuelta :: to go for a walk or a ride :: A short outing with no special goal.
+B1 :: ~tomar una decisión :: tomar una decisión :: to make a decision :: Spanish "takes" decisions; don't use hacer.
+B1 :: ~tomar en serio :: tomar en serio :: to take seriously :: Often with a pronoun: tómatelo en serio.
+B1 :: me/te/se/nos ~poner de acuerdo :: ponerse de acuerdo :: to come to an agreement :: The moment of reaching agreement. Estar de acuerdo is already agreeing.
+B1 :: ~perder el tiempo :: perder el tiempo :: to waste time :: Literally "to lose the time".
+B1 :: ~pasar por alto :: pasar por alto :: to overlook, to ignore :: On purpose or by accident.
+B1 :: pasarlo bien :: pasarlo bien :: to have a good time :: In Latin America, pasarla bien.
+B1 :: ~seguir adelante :: seguir adelante :: to keep going, to move on :: Often after a difficulty.
+B1 :: ~salir adelante :: salir adelante :: to get ahead, to pull through :: To succeed despite problems.
+B1 :: ~quedar claro :: quedar claro :: to be clear, to become clear :: ¿Queda claro? = Is that clear?
+B1 :: sin embargo :: sin embargo :: however, nevertheless :: Never changes. Contrasts with what was just said, more formal than pero.
+B1 :: no obstante :: no obstante :: nevertheless, however :: Like sin embargo, but more formal.
+B1 :: por lo tanto :: por lo tanto :: therefore :: Introduces a logical result. More formal than así que.
+B1 :: por tanto :: por tanto :: therefore :: Same as por lo tanto.
+B1 :: es decir :: es decir :: that is, in other words :: Says the same thing more clearly.
+B1 :: en cambio :: en cambio :: on the other hand, instead :: Contrasts two people or things.
+B1 :: en realidad :: en realidad :: actually, in fact :: Actualmente is a false friend: it means "currently".
+B1 :: en general :: en general :: in general, usually :: Never changes.
+B1 :: en cuanto a :: en cuanto a :: as for, regarding :: Changes the topic to something specific.
+B1 :: en cuanto :: en cuanto :: as soon as :: For the future, use the subjunctive: en cuanto llegue.
+B1 :: a pesar de :: a pesar de :: despite, in spite of :: Followed by a noun, an infinitive, or que + verb.
+B1 :: a partir de :: a partir de :: from, starting :: A partir de mañana = from tomorrow on.
+B1 :: a causa de :: a causa de :: because of :: Followed by a noun. Slightly formal.
+B1 :: debido a :: debido a :: due to :: Followed by a noun. Formal, common in the news.
+B1 :: gracias a :: gracias a :: thanks to :: For a cause with a good result.
+B1 :: con tal de :: con tal de :: as long as, just to :: Shows what someone would do to get something.
+B1 :: siempre y cuando :: siempre y cuando :: as long as, provided that :: A condition. Followed by the subjunctive.
+B1 :: a menos que :: a menos que :: unless :: Always followed by the subjunctive.
+B1 :: a no ser que :: a no ser que :: unless :: Always followed by the subjunctive.
+B1 :: ya que :: ya que :: since, because :: Gives a reason the listener may already know.
+B1 :: puesto que :: puesto que :: since, given that :: Like ya que, but more formal.
+B1 :: sin que :: sin que :: without (someone doing something) :: Always followed by the subjunctive: sin que nadie lo sepa.
+B1 :: antes de que :: antes de que :: before (something happens) :: Always followed by the subjunctive.
+B1 :: hasta que :: hasta que :: until :: For the future, use the subjunctive: hasta que vuelvas.
+B1 :: mientras tanto :: mientras tanto :: meanwhile :: Two things happening at the same time.
+B1 :: de todas formas :: de todas formas :: anyway, in any case :: Same as de todos modos.
+B1 :: de todos modos :: de todos modos :: anyway, in any case :: Says something stays true no matter what.
+B1 :: de todas maneras :: de todas maneras :: anyway, in any case :: Same as de todos modos.
+B1 :: en todo caso :: en todo caso :: in any case, if anything :: Limits or corrects what was said.
+B1 :: en cualquier caso :: en cualquier caso :: in any case, either way :: Whatever happens, this is true.
+B1 :: por si acaso :: por si acaso :: just in case :: For being prepared: lleva un paraguas, por si acaso.
+B1 :: por cierto :: por cierto :: by the way :: Brings up something new. It does not mean "for certain".
+B1 :: por desgracia :: por desgracia :: unfortunately :: Desgracia means misfortune, not disgrace.
+B1 :: por suerte :: por suerte :: luckily :: The opposite of por desgracia.
+B1 :: por lo general :: por lo general :: generally, as a rule :: What usually happens.
+B1 :: por un lado :: por un lado :: on the one hand :: Usually followed by por otro lado.
+B1 :: por otro lado :: por otro lado :: on the other hand :: Adds another side to the argument.
+B1 :: por otra parte :: por otra parte :: on the other hand, besides :: Adds a new point.
+B1 :: al fin y al cabo :: al fin y al cabo :: after all, in the end :: Gives the reason that matters most.
+B1 :: hoy en día :: hoy en día :: nowadays :: Compares the present with the past.
+B1 :: a menudo :: a menudo :: often :: Same as frecuentemente, and more natural.
+B1 :: a diario :: a diario :: daily, every day :: Same as todos los días.
+B1 :: en seguida :: enseguida :: right away :: Also written as one word: enseguida.
+B1 :: de pronto :: de pronto :: suddenly :: Same as de repente. In Colombia it often means "maybe".
+B1 :: poco a poco :: poco a poco :: little by little :: For slow, steady change.
+B1 :: tarde o temprano :: tarde o temprano :: sooner or later :: Spanish says "late or early".
+B1 :: de memoria :: de memoria :: by heart :: Saber de memoria = to know by heart.
+B1 :: a propósito :: a propósito :: on purpose; by the way :: At the start of a sentence it usually means "by the way".
+B1 :: sin querer :: sin querer :: by accident, without meaning to :: Fue sin querer = it was an accident.
+B1 :: en broma :: en broma :: as a joke, kidding :: The opposite of en serio.
+B1 :: qué va :: ¡qué va! :: no way! not at all! :: A strong, informal no. Common in Spain.
+B1 :: ni idea :: ni idea :: no idea :: Short for no tengo ni idea.
+B1 :: lo antes posible :: lo antes posible :: as soon as possible :: Never changes.
+B1 :: cuanto antes :: cuanto antes :: as soon as possible :: Same as lo antes posible.
+B1 :: hasta ahora :: hasta ahora :: so far, until now :: As a goodbye in Spain, it means "see you in a minute".
+B1 :: a la vez :: a la vez :: at the same time :: Same as al mismo tiempo.
+B1 :: al mismo tiempo :: al mismo tiempo :: at the same time :: Never changes.
+B1 :: de hecho :: de hecho :: in fact :: Adds proof or a stronger detail.
+B1 :: a ver si :: a ver si :: let's see if, I hope :: Shows hope or a soft suggestion: a ver si nos vemos.
+B1 :: menos mal :: menos mal :: thank goodness, just as well :: Relief that something bad didn't happen.
+B1 :: en mi/tu/su opinión :: en mi opinión :: in my opinion :: Only the owner changes: en tu opinión, en su opinión.
+B1 :: desde mi/tu/su punto de vista :: desde mi punto de vista :: from my point of view :: Only the owner changes.
+B1 :: como si :: como si :: as if :: Followed by the past subjunctive: como si fuera.
+B1 :: ojalá que :: ojalá (que) :: I hope that, hopefully :: Always followed by the subjunctive. From an Arabic phrase about God's will.
+B2 :: a medida que :: a medida que :: as (something progresses) :: Two things change together.
+B2 :: a lo largo de :: a lo largo de :: throughout, along :: For time or space: a lo largo del día.
+B2 :: a lo largo del :: a lo largo de :: throughout, along :: For time or space: a lo largo del día.
+B2 :: a raíz de :: a raíz de :: as a result of, following :: The event that started something. Raíz means "root".
+B2 :: a base de :: a base de :: by means of, made from :: Shows the main ingredient or method.
+B2 :: a costa de :: a costa de :: at the expense of :: Something was gained but something else was lost.
+B2 :: a favor de :: a favor de :: in favor of :: The opposite is en contra de.
+B2 :: en contra de :: en contra de :: against :: For opinions and opposition.
+B2 :: en función de :: en función de :: depending on, according to :: Common in work and academic Spanish.
+B2 :: en torno a :: en torno a :: around, about :: For a topic, or an approximate number.
+B2 :: en vista de :: en vista de :: in view of :: The situation that explains a decision.
+B2 :: con respecto a :: con respecto a :: regarding, with respect to :: Same as en cuanto a, more formal.
+B2 :: con el fin de :: con el fin de :: in order to :: A formal version of para.
+B2 :: a fin de cuentas :: a fin de cuentas :: after all, in the end :: Same as al fin y al cabo.
+B2 :: a grandes rasgos :: a grandes rasgos :: broadly speaking :: A summary without details.
+B2 :: de ahí que :: de ahí que :: hence, that's why :: Followed by the subjunctive. Formal.
+B2 :: dado que :: dado que :: given that, since :: A formal reason.
+B2 :: aun así :: aun así :: even so, still :: The result is surprising after what was said.
+B2 :: aun cuando :: aun cuando :: even when, even though :: Stronger than aunque.
+B2 :: por más que :: por más que :: no matter how much :: Effort without result.
+B2 :: por mucho que :: por mucho que :: however much, no matter how much :: Same as por más que.
+B2 :: pase lo que pase :: pase lo que pase :: whatever happens :: A fixed subjunctive phrase; it never changes.
+B2 :: sea como sea :: sea como sea :: one way or another, be that as it may :: A fixed subjunctive phrase; it never changes.
+B2 :: ni mucho menos :: ni mucho menos :: far from it, not at all :: Makes a denial stronger.
+B2 :: en absoluto :: en absoluto :: not at all :: Looks positive but means no.
+B2 :: en definitiva :: en definitiva :: in short, ultimately :: Introduces the conclusion.
+B2 :: en resumen :: en resumen :: in short, to sum up :: Introduces a summary.
+B2 :: en principio :: en principio :: in principle, as far as we know :: The plan could still change. Al principio means "at first".
+B2 :: en el fondo :: en el fondo :: deep down :: What is true under the surface.
+B2 :: hoy por hoy :: hoy por hoy :: at the present time, right now :: It's true now but may change.
+B2 :: de antemano :: de antemano :: beforehand, in advance :: Gracias de antemano = thanks in advance.
+B2 :: de sobra :: de sobra :: more than enough :: Saber de sobra = to know perfectly well.
+B2 :: de golpe :: de golpe :: all of a sudden, all at once :: Golpe means "hit" or "blow".
+B2 :: de paso :: de paso :: while you're at it, on the way :: Doing one thing while doing another.
+B2 :: a escondidas :: a escondidas :: secretly, behind someone's back :: From esconder, to hide.
+B2 :: a ciegas :: a ciegas :: blindly :: Una cita a ciegas = a blind date.
+B2 :: a solas :: a solas :: alone, in private :: Often about two people talking privately.
+B2 :: al borde de :: al borde de :: on the edge of, on the verge of :: Usually something bad: al borde del colapso.
+B2 :: cara a cara :: cara a cara :: face to face :: In person.
+B2 :: de cara a :: de cara a :: with a view to, ahead of :: Preparing for something in the future.
+B2 :: ~dar por hecho :: dar por hecho :: to take for granted, to assume :: Same as dar por sentado.
+B2 :: ~dar por sentado :: dar por sentado :: to take for granted :: To assume something without checking.
+B2 :: ~dar a conocer :: dar a conocer :: to make known, to announce :: Common in the news.
+B2 :: ~dar lugar a :: dar lugar a :: to give rise to, to cause :: A formal way to say causar.
+B2 :: ~dar en el clavo :: dar en el clavo :: to hit the nail on the head :: To say or guess exactly the right thing.
+B2 :: ~echar la culpa :: echar la culpa :: to blame :: Echarle la culpa a alguien = to blame someone.
+B2 :: ~echar a perder :: echar a perder :: to spoil, to ruin :: For food, plans or people.
+B2 :: ~hacer hincapié :: hacer hincapié :: to emphasize :: Followed by "en".
+B2 :: ~hacer frente a :: hacer frente a :: to face, to deal with :: For problems and difficulties.
+B2 :: ~hacer la vista gorda :: hacer la vista gorda :: to turn a blind eye :: To pretend not to see something wrong.
+B2 :: ~llevar la contraria :: llevar la contraria :: to contradict, to disagree on purpose :: Arguing just to be difficult.
+B2 :: ~meter la pata :: meter la pata :: to put your foot in it, to mess up :: Informal. Pata is an animal's leg.
+B2 :: ~poner en marcha :: poner en marcha :: to start up, to get going :: For machines, projects and plans.
+B2 :: ~poner en duda :: poner en duda :: to question, to cast doubt on :: Slightly formal.
+B2 :: ~poner de manifiesto :: poner de manifiesto :: to make clear, to reveal :: Formal, common in news and essays.
+B2 :: ~sacar provecho :: sacar provecho :: to take advantage of, to benefit from :: Followed by "de" or "a".
+B2 :: ~tomar el pelo :: tomar el pelo :: to pull someone's leg, to tease :: ¿Me estás tomando el pelo? = Are you kidding me?
+B2 :: ~tomar medidas :: tomar medidas :: to take measures, to take action :: Common in news and politics.
+B2 :: ~correr el riesgo :: correr el riesgo :: to run the risk :: Followed by "de".
+B2 :: ~cumplir con :: cumplir con :: to fulfill, to comply with :: For duties, promises and rules.
+B2 :: ~caer bien :: caer bien :: to be liked, to make a good impression :: Works like gustar: me cae bien = I like him (as a person).
+B2 :: ~caer mal :: caer mal :: to be disliked :: Works like gustar: me cae mal = I don't like him.
+B2 :: ~estar harto/harta de :: estar harto de :: to be fed up with :: Harto changes with the person: harta, hartos, hartas.
+B2 :: ~ser capaz de :: ser capaz de :: to be able to, to be capable of :: Often shows surprise at what someone would do.
+B2 :: ~ser pan comido :: ser pan comido :: to be a piece of cake :: Literally "to be eaten bread".
+B2 :: no ~tener ni idea :: no tener ni idea :: to have no idea :: Stronger than no saber.
+B2 :: no ~tener pelos en la lengua :: no tener pelos en la lengua :: to speak bluntly :: Literally "to have no hairs on the tongue".
+B2 :: ~costar un ojo de la cara :: costar un ojo de la cara :: to cost an arm and a leg :: Literally "to cost an eye from the face".
+B2 :: ~tirar la toalla :: tirar la toalla :: to throw in the towel, to give up :: From boxing, as in English.
+B2 :: ~romper el hielo :: romper el hielo :: to break the ice :: Same image as in English.
+B2 :: a duras penas :: a duras penas :: barely, with great difficulty :: It happened, but only just.
+B2 :: en un abrir y cerrar de ojos :: en un abrir y cerrar de ojos :: in the blink of an eye :: Literally "in an opening and closing of eyes".
+B2 :: de una vez por todas :: de una vez por todas :: once and for all :: Shows impatience.
+B2 :: hasta cierto punto :: hasta cierto punto :: to a certain extent :: You only partly agree.
+B2 :: el hecho de que :: el hecho de que :: the fact that :: Often followed by the subjunctive.
+C1 :: a sabiendas de :: a sabiendas de :: knowing full well :: Doing something on purpose, aware of the result.
+C1 :: so pena de :: so pena de :: under penalty of, or else risk :: Formal and legal.
+C1 :: en aras de :: en aras de :: for the sake of :: Formal.
+C1 :: en pos de :: en pos de :: in pursuit of :: Formal or literary.
+C1 :: habida cuenta de :: habida cuenta de :: in view of, considering :: Very formal.
+C1 :: huelga decir :: huelga decir :: needless to say :: Formal. Here huelga has nothing to do with a strike.
+C1 :: no es para menos :: no es para menos :: and no wonder, with good reason :: Says a strong reaction is justified.
+C1 :: a rajatabla :: a rajatabla :: strictly, to the letter :: Following rules exactly.
+C1 :: a regañadientes :: a regañadientes :: reluctantly :: Doing something while complaining.
+C1 :: a trancas y barrancas :: a trancas y barrancas :: with great difficulty :: Informal, mostly in Spain.
+C1 :: al pie de la letra :: al pie de la letra :: to the letter, exactly :: For following instructions or repeating words.
+C1 :: de buenas a primeras :: de buenas a primeras :: out of the blue :: Suddenly and without warning.
+C1 :: de cabo a rabo :: de cabo a rabo :: from start to finish :: Often about reading something completely.
+C1 :: por ende :: por ende :: therefore, hence :: A formal version of por lo tanto.
+C1 :: por antonomasia :: por antonomasia :: par excellence :: The most typical example of its kind.
+C1 :: ~dar rienda suelta :: dar rienda suelta :: to give free rein :: To emotions or imagination.
+C1 :: ~dar gato por liebre :: dar gato por liebre :: to rip off, to sell a dud :: Literally "to give cat for hare".
+C1 :: ~dar abasto :: dar abasto :: to keep up, to cope :: Mostly negative: no doy abasto = I can't keep up.
+C1 :: ~echar leña al fuego :: echar leña al fuego :: to add fuel to the fire :: To make a conflict worse.
+C1 :: ~hacer mella :: hacer mella :: to take its toll, to have an effect :: For criticism, tiredness or time.
+C1 :: ~hacer caso omiso :: hacer caso omiso :: to ignore, to disregard :: The formal opposite of hacer caso.
+C1 :: ~ir al grano :: ir al grano :: to get to the point :: Literally "to go to the grain".
+C1 :: ~poner el dedo en la llaga :: poner el dedo en la llaga :: to touch on a sore point :: Literally "to put the finger in the wound".
+C1 :: ~poner de relieve :: poner de relieve :: to highlight :: Formal, common in essays.
+C1 :: ~sacar a colación :: sacar a colación :: to bring up (a topic) :: For mentioning something in a conversation.
+C1 :: ~sacar de quicio :: sacar de quicio :: to drive someone crazy :: To annoy a lot. Quicio is a door hinge.
+C1 :: ~salir a la luz :: salir a la luz :: to come to light :: For secrets and new information.
+C1 :: ~traer sin cuidado :: traer sin cuidado :: to not matter to someone :: Me trae sin cuidado = I couldn't care less.
+C1 :: ~caer en saco roto :: caer en saco roto :: to fall on deaf ears :: For advice nobody follows. Literally "to fall in a torn sack".
+C1 :: ~brillar por su ausencia :: brillar por su ausencia :: to be conspicuously absent :: Ironic: literally "to shine by its absence".
+C1 :: ~matar dos pájaros de un tiro :: matar dos pájaros de un tiro :: to kill two birds with one stone :: Spanish uses one shot, not one stone.
+C1 :: ~llover sobre mojado :: llover sobre mojado :: to be one problem on top of another :: Literally "to rain on wet ground".
+C1 :: no ~dar pie con bola :: no dar pie con bola :: to get everything wrong :: Informal.
+C1 :: en tela de juicio :: en tela de juicio :: in question, in doubt :: Usually with poner or estar.
+C1 :: a todas luces :: a todas luces :: clearly, obviously :: Formal.
+C1 :: contra viento y marea :: contra viento y marea :: against all odds :: Literally "against wind and tide".
+A2 :: la verdad es que :: la verdad es que :: the truth is that, to be honest :: Introduces an honest opinion or a confession. Very common in speech.
+A2 :: el problema es que :: el problema es que :: the problem is that :: Introduces what is wrong.

@@ -1,0 +1,319 @@
+0000	por favor	F	please	Goes at the start or end of any request.	Primero, ¿puedo oír su nombre, por favor?	First of all, may I have your name, please?
+0001	muchas gracias	F	thank you very much	Stronger than just "gracias".	Muchas gracias por su obsequio de navidad.	Thank you for the Christmas gift.
+0002	de nada	F	you're welcome	The usual answer to "gracias".	—Gracias por todo. —De nada.	"Thanks for everything." "You're welcome."
+0003	buenos días	F	good morning	Used until about midday.	Buenos días. Es hora de levantarse.	Good morning. It's time to get up.
+0004	buenas tardes	F	good afternoon	Used from midday until it gets dark.	Damas y caballeros, buenas tardes.	Good evening, ladies and gentlemen.
+0005	buenas noches	F	good evening, good night	Used both to greet and to say goodbye at night.	Gracias por traerme a casa. Buenas noches.	Thanks for bringing me home. Good night.
+0006	por supuesto	F	of course	A strong, friendly yes.	Por supuesto que voy a hacer eso.	Of course, I'm going to do that.
+0007	lo siento	F	I'm sorry	For apologizing or showing sympathy. Literally "I feel it".	No puedo hacer nada más. Lo siento.	I can't do anything else. I'm sorry.
+0008	¿qué tal?	F	how are you? how's it going?	An informal greeting. Also asks how something was: ¿Qué tal la película?	Hola, Ana. ¿Qué tal?	Hi, Ana. How's it going?
+0009	un poco de	F	a little, some	Goes before a noun you can't count: un poco de agua.	Dame un poco de tiempo para pensar.	Give me some time to think.
+0010	un poco	F	a little, a bit	Softens an adjective or verb: un poco cansado.	Sé que hemos venido un poco pronto.	I know we're a little early.
+0011	gustar	V	to like	Works backwards from English: the thing liked is the subject. Me gusta el café = coffee pleases me.	Él no me gusta, pero ella sí.	I do not like him, but I like her.
+0012	tener hambre	V	to be hungry	Spanish "has" hunger instead of "being" hungry.	No puedes tener hambre. Acabas de cenar.	You can't be hungry. You've just had dinner.
+0013	tener sed	V	to be thirsty	Spanish "has" thirst instead of "being" thirsty.	Tengo sed. Quisiera una taza de café.	I am thirsty. I would like to have a cup of coffee.
+0014	tener sueño	V	to be sleepy	Spanish "has" sleepiness instead of "being" sleepy.	La verdad es que yo también tengo sueño.	I'm kind of sleepy, too.
+0015	tener frío	V	to be cold (a person)	Only for how a person feels. For the weather, use hace frío.	Estoy sentado al sol, pero aún tengo frío.	I'm sitting in the sun, but I'm still cold.
+0016	tener calor	V	to be hot (a person)	Only for how a person feels. For the weather, use hace calor.	¿No tienes calor con toda esa ropa puesta?	Aren't you hot wearing all those clothes?
+0017	por la mañana	F	in the morning	In Latin America you will also hear en la mañana.	Hacía mucho frío ayer por la mañana.	It was very cold yesterday morning.
+0018	por la tarde	F	in the afternoon	In Latin America you will also hear en la tarde.	Me gustaría verle mañana por la tarde.	I'd like to see him tomorrow afternoon.
+0019	por la noche	F	at night, in the evening	In Latin America you will also hear en la noche.	Tiene que haber llovido por la noche.	It must've rained during the night.
+0020	todos los días	F	every day	Literally "all the days".	¿Los japoneses comen sushi todos los días?	Do Japanese people eat sushi every day?
+0021	hay que	F	you have to, one must	A rule for people in general, not one person. Followed by an infinitive: hay que comer.	No basta con decirlo: hay que demostrarlo.	Actions speak louder than words.
+0022	tener que	V	to have to	Says something is necessary. Only "tener" changes (tengo que, tuvimos que), then an infinitive.	Tendremos que celebrar el solsticio de invierno.	We'll have to celebrate the winter solstice.
+0023	ir a + verb	V	to be going to (do something)	The everyday way to talk about the future. Only "ir" changes: voy a comer, van a salir.	Mañana voy a visitar a mis abuelos.	Tomorrow I'm going to visit my grandparents.
+0024	cerca de	F	near, close to	Also means "about" with numbers: cerca de cien personas.	Esto costará cerca de diez mil yenes.	It will cost around 10,000 yen.
+0025	lejos de	F	far from	The opposite of cerca de.	Mantén tus manos lejos de tus bolsillos.	Keep your hands out of your pockets.
+0026	al lado de	F	next to, beside	Literally "at the side of".	Yo me senté al lado de ella.	I sat beside her.
+0027	hasta luego	F	see you later, bye	A normal goodbye, even if you won't meet again soon.	Sólo se fue, no dijo siquiera "hasta luego".	He just left, he didn't even say "See you later".
+0028	hasta mañana	F	see you tomorrow	Used when you will meet the next day.	Me voy a casa. ¡Hasta mañana!	I'm going home. See you tomorrow!
+0029	fin de semana	F	weekend	Literally "end of week".	Nunca trabajo durante el fin de semana.	I never work during weekends.
+0030	¿qué hora es?	F	what time is it?	The answer starts with es la una or son las...	Por favor, ¿puede decirme qué hora es?	Would you tell me the time, please?
+0031	llamarse	V	to be called, someone's name is	Literally "I call myself": me llamo Ana.	Mi hermana se llama Lucía.	My sister's name is Lucía.
+0032	está bien	F	it's fine, OK	Shows you agree or accept something.	Está bien si no me quieres ayudar.	If you don't want to help me, that's fine.
+0033	a veces	F	sometimes	Its place in the sentence is flexible.	A veces me echo en el pasto.	I sometimes lie on the grass.
+0034	claro que sí	F	of course, yes	A warm, strong yes. The opposite is claro que no.	—¿Me ayudas? —¡Claro que sí!	"Will you help me?" "Of course!"
+0035	mucho gusto	F	nice to meet you	Said when you meet someone for the first time.	Mucho gusto, soy Carlos.	Nice to meet you, I'm Carlos.
+0036	¿por qué?	F	why?	Two words when it asks a question. Porque, one word, means "because".	¿Por qué siempre llegas tarde al colegio?	Why are you always late for school?
+0037	tener ganas de	V	to feel like, to want to	Followed by an infinitive or a noun: tengo ganas de salir.	No tengo ganas de ir de compras.	I don't feel like going shopping.
+0038	tener miedo	V	to be afraid	Add "de" or "a" for what you fear: tengo miedo de caer.	Me gustaría que dejaras de tenerme miedo.	I wish you'd stop being afraid of me.
+0039	tener razón	V	to be right	Only for people. For facts, use es verdad or es correcto.	Tienes miedo de que tenga razón, ¿no?	You're afraid I'm right, aren't you?
+0040	tener prisa	V	to be in a hurry	In Latin America you will also hear estar apurado.	Tenía prisa por ver a su madre.	He was in a hurry to see his mother.
+0041	tener cuidado	V	to be careful	Ten cuidado is a common warning. Add "con" for the danger.	Ten cuidado para no romper los huevos.	Be careful not to break these eggs.
+0042	tener suerte	V	to be lucky	Spanish "has" luck instead of "being" lucky.	Tenemos suerte de que no sea lunes.	We're lucky it's not Monday.
+0043	acabar de + verb	V	to have just (done something)	For something that happened a moment ago: acabo de llegar = I just arrived.	El reloj acaba de marcar las tres.	The clock has just struck three.
+0044	volver a + verb	V	to (do something) again	Volver a leer = to read again. Same idea as otra vez.	Espero que nos volvamos a ver pronto.	I hope we see each other again soon.
+0045	empezar a + verb	V	to start to (do something)	Only "empezar" changes. Comenzar a means the same.	Empecé a estudiar chino la semana pasada.	I started learning Chinese last week.
+0046	dejar de + verb	V	to stop (doing something)	Dejó de fumar = he stopped smoking.	¡Deja de fingir que no me conoces!	Stop pretending you don't know me.
+0047	terminar de + verb	V	to finish (doing something)	Only "terminar" changes; the next verb stays an infinitive.	Para cuando llegues, habremos terminado de comer.	We'll have finished eating by the time you arrive.
+0048	tratar de + verb	V	to try to	Means the same as intentar, which needs no "de".	Él trata de impresionar a sus amigos.	He tries to impress his friends.
+0049	hacer falta	V	to be needed, to be missing	Works like gustar: me hace falta tiempo = I need time.	Hace falta agregar más detalles al informe.	You have to add more details to the report.
+0050	hacer frío	V	to be cold (weather)	For weather and places. For people, use tener frío.	Hace mucho viento, pero no hace frío.	It's very windy, but it isn't cold.
+0051	hacer calor	V	to be hot (weather)	For weather and places. For people, use tener calor.	Hace calor para esta época del año.	It's warm for this time of year.
+0052	hace mucho tiempo	F	a long time ago	Hace + time = that much time ago.	Hace mucho tiempo que no escribo nada.	It's been a long time since I've written anything.
+0053	hace poco	F	not long ago, recently	Short for hace poco tiempo.	Su padre quedó desempleado hace poco tiempo.	His father lost his job recently.
+0054	hace años	F	years ago	Hace + time = that much time ago.	No veía estas fotos desde hace años.	I haven't seen these pictures in years.
+0055	de vez en cuando	F	from time to time	Less often than a veces.	De vez en cuando ella juega tenis.	Now and then she plays tennis.
+0056	por ejemplo	F	for example	Used just like in English.	Por ejemplo, esto es un bolígrafo.	For example, this is a pen.
+0057	por eso	F	that's why, so	Points back to the reason you just gave.	Llovía, por eso no salimos.	It was raining; that's why we didn't go out.
+0058	por fin	F	finally, at last	Shows relief after waiting.	Tras tantas citas, por fin se besaron.	After so many dates, they finally kissed.
+0059	al final	F	in the end, at the end	How things turned out. Por fin shows relief instead.	Al final os habituaréis a hacer esto.	You'll eventually get used to doing this.
+0060	al principio	F	at first, at the beginning	Often followed later by a change: al principio no me gustaba...	Al principio, te confundí con tu hermano.	At first, I mistook you for your brother.
+0061	de repente	F	suddenly	Very common in stories. In some countries it also means "maybe".	De repente, un perro empezó a ladrar.	Suddenly, a dog began to bark.
+0062	en serio	F	seriously, really	¿En serio? shows surprise, like "Really?".	¿Esta frase va en serio? ¡Obviamente no!	Is this sentence meant seriously? Of course not!
+0063	de verdad	F	really, truly	¿De verdad? = Really? As a description: real, un amigo de verdad.	Nunca había visto un elefante de verdad.	I'd never seen a real elephant.
+0064	sobre todo	F	above all, especially	Points out the most important thing.	Y sobre todo, sé verdadero contigo mismo.	Above all, be true to yourself.
+0065	más o menos	F	more or less, so-so	Also a common answer to ¿Qué tal?	¿Podés esperar más o menos una hora?	Can you wait about an hour?
+0066	tal vez	F	maybe, perhaps	Same as quizás. Often followed by the subjunctive.	Tal vez lo dejé sobre la mesa.	Maybe I left it on the table.
+0067	a lo mejor	F	maybe, probably	Informal. Unlike tal vez, it uses the normal (indicative) verb.	A lo mejor nos podemos ayudar mutuamente.	Maybe we can help each other out.
+0068	en punto	F	exactly, sharp (time)	A las tres en punto = at three o'clock sharp.	El tren sale a las nueve en punto.	The train leaves at nine o'clock.
+0069	antes de	F	before	Followed by a noun or an infinitive: antes de comer.	Hagámoslo antes de que cambie de opinión.	Let's do this before I change my mind.
+0070	después de	F	after	Followed by a noun or an infinitive: después de comer.	Siempre quiero dormir después de la cena.	I always want to sleep after dinner.
+0071	además de	F	besides, as well as	Adds one more thing. Además alone means "also, what's more".	Nuestro profesor habla francés además de inglés.	Our teacher speaks French as well as English.
+0072	a través de	F	through, by means of	For moving through a place or doing something by some means.	Caminamos a través de una larga galería.	We walked through a long gallery.
+0073	en vez de	F	instead of	Same as en lugar de.	Ella usó margarina en vez de mantequilla.	She used margarine instead of butter.
+0074	en lugar de	F	instead of	Same as en vez de.	Él fue en lugar de su padre.	He went instead of his father.
+0075	para siempre	F	forever	Literally "for always".	¿De verdad quieres permanecer joven para siempre?	Do you really want to stay young forever?
+0076	otra vez	F	again	Literally "another time".	No quiero que esto suceda otra vez.	I don't want this to happen again.
+0077	una vez	F	once	Dos veces = twice, tres veces = three times.	Solo he estado allí una vez.	I've only been there once.
+0078	ya no	F	not anymore, no longer	Something was true before but isn't now: ya no vivo aquí.	Mi padre solía fumar, pero ya no.	My father used to smoke, but now he doesn't.
+0079	todavía no	F	not yet	The opposite of ya (already).	Todavía no soy muy bueno al voleibol.	I'm still not very good at volleyball.
+0080	ni siquiera	F	not even	Makes a negative stronger: ni siquiera me saludó.	Ni siquiera tengo tiempo para estar cansado.	I don't even have time to be tired.
+0081	lo mismo	F	the same (thing)	For an idea or action, not a specific object.	Eso no es lo mismo en realidad.	That's really not the same thing.
+0082	lo que pasa es que	F	the thing is that	Introduces an explanation or excuse.	Quiero ir, lo que pasa es que no tengo dinero.	I want to go; the thing is that I don't have any money.
+0083	no pasa nada	F	it's OK, no problem	Calms someone down or accepts an apology.	Si se rompe, no pasa nada.	If it breaks, that's alright.
+0084	¿qué pasa?	F	what's happening? what's wrong?	With friends it can also be a greeting.	Tendrás que esperar a ver qué pasa.	You'll have to wait and see.
+0085	¿qué te parece?	F	what do you think?	Asks for an opinion about something specific.	¿Qué te parece si salimos a correr?	How about taking up jogging?
+0086	parecer que	V	it seems (to me) that, I think that	Works like gustar: me parece que sí = I think so.	Me parece que esto es demasiado caro.	It seems to me that this is too expensive.
+0087	doler	V	to hurt	Works like gustar: me duele la cabeza = my head hurts.	Me duele el dedo pequeño del pie.	I have a pain in my little toe.
+0088	encantar	V	to love (a thing or activity)	Works like gustar, but stronger. For loving people, use querer or amar.	Me encanta el vestido que llevas puesto.	I love the outfit you're wearing.
+0089	estar de acuerdo	V	to agree	Add "con" for the person: estoy de acuerdo contigo.	Estoy de acuerdo contigo.	I agree with you.
+0090	de acuerdo	F	OK, agreed	On its own it accepts a plan.	Todos estaban de acuerdo con su idea.	Everybody agreed with his idea.
+0091	ir de compras	V	to go shopping	For shopping as an activity. For groceries: hacer la compra.	Yo fui de compras con una amiga.	I went shopping with a friend.
+0092	dar un paseo	V	to go for a walk	Literally "to give a walk".	Estoy dando un paseo en un parque.	I'm taking a walk in a park.
+0093	hacer cola	V	to stand in line	Also hacer fila in Latin America.	Los británicos están acostumbrados a hacer cola.	British people are used to standing in queues.
+0094	hacer ejercicio	V	to exercise	Physical exercise. School exercises are hacer ejercicios.	La viejita hace ejercicio todas las mañanas.	The old lady exercises every morning.
+0095	echar de menos	V	to miss (someone or something)	Common in Spain. Latin America usually says extrañar.	Él echa de menos a su familia.	He misses his family.
+0096	cada vez más	F	more and more	Shows something is increasing: cada vez más caro.	El mundo cambia cada vez más deprisa.	The world is changing more and more quickly.
+0097	cada vez menos	F	less and less	Shows something is decreasing.	Este periódico está vendiendo cada vez menos copias.	This newspaper is selling fewer and fewer copies.
+0098	a tiempo	F	on time, in time	Llegar a tiempo = to arrive on time.	¿El avión va a salir a tiempo?	Is this plane on schedule?
+0099	por lo menos	F	at least	Same as al menos.	Puedo andar por lo menos dos millas.	I can walk at least two miles.
+0100	al menos	F	at least	Same as por lo menos.	El viaje durará al menos cinco días.	The trip will take at least five days.
+0101	desde hace	F	for (a period until now)	Uses the present tense: vivo aquí desde hace dos años = I've lived here for two years.	No veía estas fotos desde hace años.	I haven't seen these pictures in years.
+0102	llevarse bien	V	to get along well	Add "con" for the person: me llevo bien con ella.	Me llevo bien con mi hermano menor.	I get along with my younger brother.
+0103	llevarse mal	V	to get along badly	Add "con" for the person.	Mi gato y mi perro se llevan mal.	My cat and my dog don't get along.
+0104	a ver	F	let's see	Used to start looking at or thinking about something. Sounds just like haber.	A ver, enséñame la foto.	Let's see, show me the photo.
+0105	es que	F	it's just that, the thing is	Softens a reason or an excuse: es que no tengo tiempo.	No puedo ir, es que tengo que trabajar.	I can't go; it's just that I have to work.
+0106	lo que	F	what, the thing that	For an idea, not a specific object: lo que quiero = what I want.	Saca lo que tengas en tu bolsillo.	Empty your pocket.
+0107	así que	F	so	Introduces the result: llovía, así que me quedé en casa.	Estaba cansada, así que me fui a dormir.	I was tired, so I went to bed.
+0108	o sea	F	I mean, in other words	Very common in speech, to explain or as a filler.	¿O sea que no le dijiste nada?	You mean you didn't tell him anything?
+0109	para que	F	so that	Always followed by the subjunctive: para que entiendas.	Usa guantes para que no dejes huellas.	Use gloves so you don't leave fingerprints.
+0110	darse prisa	F	to hurry up	Date prisa = hurry up. Latin America also says apúrate.	He aparcado en doble fila, ¿podría darse prisa?	I'm double-parked. Could you hurry it up?
+0111	darse cuenta de que	V	to realize that	The whole phrase means "realize". Realizar is a false friend: it means to carry out.	Me di cuenta de que me mirabas.	I noticed that you were staring at me.
+0112	darse cuenta de	V	to realize, to notice (something)	The verb and the pronoun change together: me doy, te das, se dio cuenta.	Se dio cuenta de su error.	He realized his mistake.
+0113	darse cuenta	V	to realize, to notice	The verb and the pronoun change together: me doy, te das, se dio cuenta. Literally "to give oneself account".	Llegué a casa y me di cuenta: no tenía las llaves.	I got home and realized I didn't have the keys.
+0114	darse cuenta	F	to realize, to notice	Literally "to give oneself account".	Llegué a casa y me di cuenta: no tenía las llaves.	I got home and realized I didn't have the keys.
+0115	estar a punto de	V	to be about to	Something will happen in a moment. Followed by an infinitive.	Algo malo estaba a punto de suceder.	Something wrong was about to happen.
+0116	a punto de	F	about to, on the verge of	Followed by an infinitive.	Los cerezos están a punto de florecer.	The cherry trees are about to blossom.
+0117	llevar a cabo	V	to carry out	For plans, projects and studies. A little formal.	Llevaron a cabo el proyecto en un año.	They carried out the project in a year.
+0118	tener en cuenta	V	to take into account, to keep in mind	Tomar en cuenta means the same in Latin America.	Por favor ten en cuenta este hecho.	Please bear this fact in mind.
+0119	tener sentido	V	to make sense	Spanish "has" sense instead of "making" it.	Su explicación del problema no tenía sentido.	Her explanation of the problem was nonsense.
+0120	tener que ver con	V	to have to do with	Says two things are related. No tiene nada que ver = it's unrelated.	Eso no tiene que ver con el problema.	That has nothing to do with the problem.
+0121	valer la pena	V	to be worth it	Followed by an infinitive: vale la pena esperar. Literally "to be worth the sorrow".	No vale la pena reparar el coche.	It isn't worth repairing this car.
+0122	merecer la pena	V	to be worth it	Same as valer la pena. More common in Spain.	No merece la pena reparar ese coche.	The car isn't worth repairing.
+0123	hacer caso	V	to pay attention, to listen to (advice)	Hazme caso = listen to me, do what I say.	Me arrepiento de no haber hecho caso.	I regret not paying attention.
+0124	hacer daño	V	to hurt, to harm	For people, or for food that makes you feel bad.	Aquélla no hace daño de ningún tipo.	That doesn't do any harm.
+0125	echar una mano	V	to lend a hand, to help	Informal. Dar una mano is common in Latin America.	Sólo deseaba echar una mano al equipo.	I just wanted to help the team.
+0126	echar un vistazo	V	to take a look	A quick look, not a careful one.	Me gustaría que le echaras un vistazo.	I'd like you to take a look at this.
+0127	dar igual	V	to not matter, to be all the same	Works like gustar: me da igual = I don't mind.	Me da igual lo que él haga.	I don't care what he does.
+0128	dar miedo	V	to be scary, to frighten	Works like gustar: me da miedo = it scares me.	Me da miedo entrar en la cueva.	I'm afraid to go into the cave.
+0129	dar vergüenza	V	to make someone embarrassed	Works like gustar: me da vergüenza. Embarazada is a false friend: it means pregnant.	Me daba vergüenza salir con ropa vieja.	I was ashamed to go out in old clothes.
+0130	dar pena	V	to make someone sad or sorry	In Mexico and Central America it often means to feel embarrassed.	Me dan pena aquellos a los que no les gusta.	I feel sorry for whoever doesn't like him.
+0131	dar las gracias	V	to thank	Literally "to give the thanks".	No quería irme sin darte las gracias.	I didn't want to leave without saying thank you.
+0132	dar una vuelta	V	to go for a walk or a ride	A short outing with no special goal.	¿Te gustaría dar una vuelta en bicicleta?	Would you like to go for a bike ride?
+0133	tomar una decisión	V	to make a decision	Spanish "takes" decisions; don't use hacer.	¡Ya es hora de tomar una decisión!	It's high time we made a decision!
+0134	tomar en serio	V	to take seriously	Often with a pronoun: tómatelo en serio.	No te lo tomes en serio.	Don't take it seriously.
+0135	ponerse de acuerdo	V	to come to an agreement	The moment of reaching agreement. Estar de acuerdo is already agreeing.	Nos pusimos de acuerdo entre nosotros.	We agreed among ourselves.
+0136	perder el tiempo	V	to waste time	Literally "to lose the time".	Dejá de perder el tiempo de todos.	Stop wasting everyone's time.
+0137	pasar por alto	V	to overlook, to ignore	On purpose or by accident.	Hemos pasado por alto muchos puntos importantes.	We've overlooked many important facts.
+0138	pasarlo bien	F	to have a good time	In Latin America, pasarla bien.	Muchachos, id a pasarlo bien.	You guys go and have a good time.
+0139	seguir adelante	V	to keep going, to move on	Often after a difficulty.	Seguimos adelante a pesar de los obstáculos.	We pushed ahead despite the obstacles.
+0140	salir adelante	V	to get ahead, to pull through	To succeed despite problems.	Hago lo mínimo que puedo para salir adelante.	I do as little as I can to get by.
+0141	quedar claro	V	to be clear, to become clear	¿Queda claro? = Is that clear?	No quedó claro si lograron hacerlo o no.	It was not clear whether they had accomplished it or not.
+0142	sin embargo	F	however, nevertheless	Never changes. Contrasts with what was just said, more formal than pero.	Estudió mucho; sin embargo, no aprobó.	She studied a lot; however, she didn't pass.
+0143	no obstante	F	nevertheless, however	Like sin embargo, but more formal.	Fue un año bastante bueno, no obstante.	It was a pretty good year, nonetheless.
+0144	por lo tanto	F	therefore	Introduces a logical result. More formal than así que.	Por lo tanto es necesario reducir el costo.	Therefore, it is necessary to reduce the cost.
+0145	por tanto	F	therefore	Same as por lo tanto.	Está enfermo; por tanto, no vendrá hoy.	He's sick; therefore, he won't come today.
+0146	es decir	F	that is, in other words	Says the same thing more clearly.	Mis vecinos son financieramente estables, es decir, ricos.	My neighbors are financially stable, in other words, rich.
+0147	en cambio	F	on the other hand, instead	Contrasts two people or things.	Tú eres joven. Yo, en cambio, soy muy mayor.	You are young. I, on the contrary, am very old.
+0148	en realidad	F	actually, in fact	Actualmente is a false friend: it means "currently".	Eso no es lo mismo en realidad.	That's really not the same thing.
+0149	en general	F	in general, usually	Never changes.	En general me acuesto a las diez.	I usually go to bed at ten.
+0150	en cuanto a	F	as for, regarding	Changes the topic to something specific.	En cuanto a mí, no tengo objeción.	As for me, I have no objection.
+0151	en cuanto	F	as soon as	For the future, use the subjunctive: en cuanto llegue.	Te llamaré en cuanto llegue a casa.	I will give you a call as soon as I get home.
+0152	a pesar de	F	despite, in spite of	Followed by a noun, an infinitive, or que + verb.	A pesar de su opulencia, es infeliz.	For all his wealth, he is unhappy.
+0153	a partir de	F	from, starting	A partir de mañana = from tomorrow on.	A partir de aquí iremos en vehículo.	From this point, we'll go on by car.
+0154	a causa de	F	because of	Followed by a noun. Slightly formal.	Llegué tarde a causa de la lluvia.	I was late because of the rain.
+0155	debido a	F	due to	Followed by a noun. Formal, common in the news.	Se retrasó el partido debido a la nieve.	The game was delayed on account of snow.
+0156	gracias a	F	thanks to	For a cause with a good result.	Lo conseguí gracias a tu ayuda.	I managed it thanks to your help.
+0157	con tal de	F	as long as, just to	Shows what someone would do to get something.	No me importa, con tal de que seas feliz.	I don't care as long as you are happy.
+0158	siempre y cuando	F	as long as, provided that	A condition. Followed by the subjunctive.	Puedes salir siempre y cuando regreses pronto.	You may go out as long as you come back soon.
+0159	a menos que	F	unless	Always followed by the subjunctive.	Yo también voy, a menos que llueva.	Unless it rains, I will go, too.
+0160	a no ser que	F	unless	Always followed by the subjunctive.	Le veré, a no ser que venga demasiado tarde.	I'll see him if he doesn't come too late.
+0161	ya que	F	since, because	Gives a reason the listener may already know.	Ya que estoy aquí, ¿te gustaría chatear?	Since I'm here, would you like to chat?
+0162	puesto que	F	since, given that	Like ya que, but more formal.	Puedes escribir en ese cuaderno puesto que es tuyo.	You can write in that notebook since it's yours.
+0163	sin que	F	without (someone doing something)	Always followed by the subjunctive: sin que nadie lo sepa.	Lo hizo sin que yo lo supiera.	He did it unbeknownst to me.
+0164	antes de que	F	before (something happens)	Always followed by the subjunctive.	Anótalo antes de que se te olvide.	Write it down before you forget it.
+0165	hasta que	F	until	For the future, use the subjunctive: hasta que vuelvas.	No te vayas hasta que estemos allí.	Don't leave until we get there.
+0166	mientras tanto	F	meanwhile	Two things happening at the same time.	Mientras tanto, el clima cambiaba de repente.	Meanwhile, the weather abruptly changed.
+0167	de todas formas	F	anyway, in any case	Same as de todos modos.	¿Por qué quieres eso de todas formas?	Why do you want that anyway?
+0168	de todos modos	F	anyway, in any case	Says something stays true no matter what.	De todos modos, no tenemos otra opción.	Anyways, we have no other choice.
+0169	de todas maneras	F	anyway, in any case	Same as de todos modos.	Aunque él era pobre, de todas maneras era feliz.	Though he was poor, he was nonetheless happy.
+0170	en todo caso	F	in any case, if anything	Limits or corrects what was said.	En todo caso, no es asunto tuyo.	Anyway, it's not your problem.
+0171	en cualquier caso	F	in any case, either way	Whatever happens, this is true.	En cualquier caso, deberías venir aquí a las diez.	In any case, you must come here by ten.
+0172	por si acaso	F	just in case	For being prepared: lleva un paraguas, por si acaso.	Se lo aclararé, por si acaso.	I will make it clear for her, just in case.
+0173	por cierto	F	by the way	Brings up something new. It does not mean "for certain".	Por cierto, lo vi a él ayer.	By the way, I saw him yesterday.
+0174	por desgracia	F	unfortunately	Desgracia means misfortune, not disgrace.	Por desgracia no hablo muy bien francés.	Unfortunately, my French isn't very good.
+0175	por suerte	F	luckily	The opposite of por desgracia.	Por suerte, ninguno de los pasajeros resultó herido.	Fortunately, no passengers were injured.
+0176	por lo general	F	generally, as a rule	What usually happens.	Por lo general, acá no nieva mucho.	As a rule, it doesn't snow much here.
+0177	por un lado	F	on the one hand	Usually followed by por otro lado.	Por un lado él es gentil, pero por el otro, él es perezoso.	On one hand he is kind, but on the other hand he is lazy.
+0178	por otro lado	F	on the other hand	Adds another side to the argument.	Por un lado, él elogió mi reporte, pero por otro lado, lo criticó.	On one hand he praised my report, but on the other hand he criticized it.
+0179	por otra parte	F	on the other hand, besides	Adds a new point.	La casa tenía buen aspecto, por otra parte, el precio era bueno.	The house looked good; moreover, the price was right.
+0180	al fin y al cabo	F	after all, in the end	Gives the reason that matters most.	Al fin y al cabo, tienes razón.	After all, you're right.
+0181	hoy en día	F	nowadays	Compares the present with the past.	Hoy en día es importante saber manejar.	These days it's important to know how to drive.
+0182	a menudo	F	often	Same as frecuentemente, and more natural.	Se me hace a menudo esa pregunta.	I get asked that question a lot.
+0183	a diario	F	daily, every day	Same as todos los días.	Los accidentes de tráfico ocurren a diario.	Traffic accidents happen every day.
+0184	enseguida	F	right away	Also written as one word: enseguida.	El electricista encontró en seguida la solución.	The electrician immediately found the solution.
+0185	de pronto	F	suddenly	Same as de repente. In Colombia it often means "maybe".	Él colgó de pronto mientras yo estaba hablando.	He suddenly hung up the phone while I was speaking.
+0186	poco a poco	F	little by little	For slow, steady change.	Se está poniendo mejor poco a poco.	He is getting better bit by bit.
+0187	tarde o temprano	F	sooner or later	Spanish says "late or early".	La policía te pillará tarde o temprano.	The police are going to catch you eventually.
+0188	de memoria	F	by heart	Saber de memoria = to know by heart.	Tengo que aprenderme de memoria este poema.	I must learn this poem by heart.
+0189	a propósito	F	on purpose; by the way	At the start of a sentence it usually means "by the way".	¿Crees que cometió ese error a propósito?	Do you think he made that mistake on purpose?
+0190	sin querer	F	by accident, without meaning to	Fue sin querer = it was an accident.	Sin querer, revivió a su suegra.	He unintentionally revived his mother-in-law.
+0191	en broma	F	as a joke, kidding	The opposite of en serio.	Lo dije en broma.	I said it as a joke.
+0192	¡qué va!	F	no way! not at all!	A strong, informal no. Common in Spain.	—¿Estás enfadado? —¡Qué va!	"Are you angry?" "Not at all!"
+0193	ni idea	F	no idea	Short for no tengo ni idea.	No tengo ni idea cómo llegué aquí.	I have no idea how I got here.
+0194	lo antes posible	F	as soon as possible	Never changes.	Quiero que me respondas lo antes posible.	I want an answer from you as soon as possible.
+0195	cuanto antes	F	as soon as possible	Same as lo antes posible.	Hay que terminar el proyecto cuanto antes.	We need to finish the project as soon as possible.
+0196	hasta ahora	F	so far, until now	As a goodbye in Spain, it means "see you in a minute".	Hasta ahora nunca hemos tenido este problema.	Up to now, we've never had this problem.
+0197	a la vez	F	at the same time	Same as al mismo tiempo.	¿Cuántos libros puedo sacar a la vez?	How many books can I take out at one time?
+0198	al mismo tiempo	F	at the same time	Never changes.	Puedo hacer dos cosas al mismo tiempo.	I can do two things at the same time.
+0199	de hecho	F	in fact	Adds proof or a stronger detail.	De hecho, él no era el gerente.	Actually, he was not the manager.
+0200	a ver si	F	let's see if, I hope	Shows hope or a soft suggestion: a ver si nos vemos.	A ver si llega ya el frío.	Let's see if it's cold already.
+0201	menos mal	F	thank goodness, just as well	Relief that something bad didn't happen.	Menos mal que no se me ha caído.	Good thing I didn't drop it.
+0202	en mi opinión	F	in my opinion	Only the owner changes: en tu opinión, en su opinión.	En mi opinión, tú estás equivocado.	In my opinion, you're wrong.
+0203	desde mi punto de vista	F	from my point of view	Only the owner changes.	Intenta mirarlo desde mi punto de vista.	Try to look at it from my point of view.
+0204	como si	F	as if	Followed by the past subjunctive: como si fuera.	Parece como si estuviera intentando no reírse.	It looks like you're trying not to laugh.
+0205	ojalá (que)	F	I hope that, hopefully	Always followed by the subjunctive. From an Arabic phrase about God's will.	Ojalá que este asiento no esté ocupado.	I hope this seat is not occupied.
+0206	a medida que	F	as (something progresses)	Two things change together.	Nos volvemos olvidadizos a medida que envejecemos.	We become forgetful as we grow older.
+0207	a lo largo de	F	throughout, along	For time or space: a lo largo del día.	Conducimos a lo largo de la costa.	We drove along the coast.
+0208	a lo largo de	F	throughout, along	For time or space: a lo largo del día.	Caminamos a lo largo del río.	We walked along the river.
+0209	a raíz de	F	as a result of, following	The event that started something. Raíz means "root".	A raíz de estos incidentes, se pusieron en marcha nuevos procedimientos más eficaces.	As a result of these incidents, they set new, more effective procedures in motion.
+0210	a base de	F	by means of, made from	Shows the main ingredient or method.	Probé una sopa a base de camarones.	I tried a shrimp-based soup.
+0211	a costa de	F	at the expense of	Something was gained but something else was lost.	La broma fue a costa de Tom.	The joke is on Tom.
+0212	a favor de	F	in favor of	The opposite is en contra de.	Ellos están a favor de tu plan.	They are in favor of your plan.
+0213	en contra de	F	against	For opinions and opposition.	Estoy en contra de la pena capital.	I'm against capital punishment.
+0214	en función de	F	depending on, according to	Common in work and academic Spanish.	El precio varía en función de la demanda.	The price varies with demand.
+0215	en torno a	F	around, about	For a topic, or an approximate number.	No todo gira en torno a ti.	It's not always about you.
+0216	en vista de	F	in view of	The situation that explains a decision.	Mi sobrino fue perdonado en vista de su edad.	My nephew was excused because of his youth.
+0217	con respecto a	F	regarding, with respect to	Same as en cuanto a, more formal.	Tenés toda la razón con respecto a eso.	You're absolutely right about that.
+0218	con el fin de	F	in order to	A formal version of para.	Estoy estudiando con el fin de poder hablar quechua.	I am studying with the purpose of being able to speak Quechua.
+0219	a fin de cuentas	F	after all, in the end	Same as al fin y al cabo.	Ella no vino a fin de cuentas.	She didn't come after all.
+0220	a grandes rasgos	F	broadly speaking	A summary without details.	Te cuento el plan a grandes rasgos.	I'll tell you the plan in broad terms.
+0221	de ahí que	F	hence, that's why	Followed by the subjunctive. Formal.	Llovió toda la noche, de ahí que el suelo esté mojado.	It rained all night, which is why the ground is wet.
+0222	dado que	F	given that, since	A formal reason.	Decidimos quedarnos dentro, dado que estaba lloviendo.	We decided to stay inside since it was raining.
+0223	aun así	F	even so, still	The result is surprising after what was said.	Aun así, los inversores se mantuvieron cautelosos.	Still, many investors remained wary.
+0224	aun cuando	F	even when, even though	Stronger than aunque.	Me di cuenta de que aun cuando quería comer, no tenía tiempo suficiente.	I realized that even though I wanted to eat, I didn't have enough time.
+0225	por más que	F	no matter how much	Effort without result.	Por más que lo quieras, nunca pasará.	However badly you want it, it will never happen.
+0226	por mucho que	F	however much, no matter how much	Same as por más que.	Por mucho que insistas, no tienes razón.	No matter how hard you insist, you're wrong.
+0227	pase lo que pase	F	whatever happens	A fixed subjunctive phrase; it never changes.	Mantendré mi palabra, pase lo que pase.	I'll keep my word, whatever may happen.
+0228	sea como sea	F	one way or another, be that as it may	A fixed subjunctive phrase; it never changes.	Sea como sea, estoy ganando más experiencia.	Anyway, I'm getting more experience.
+0229	ni mucho menos	F	far from it, not at all	Makes a denial stronger.	Mary no es ni mucho menos la chica que me gusta a mí.	Mary is by no means the girl I like.
+0230	en absoluto	F	not at all	Looks positive but means no.	No me acuerdo de ti en absoluto.	I don't remember you at all.
+0231	en definitiva	F	in short, ultimately	Introduces the conclusion.	En definitiva, no volveré a hacer eso.	I definitely won't do that again.
+0232	en resumen	F	in short, to sum up	Introduces a summary.	En resumen, es un hombre muy capaz.	In short, he is a man of great ability.
+0233	en principio	F	in principle, as far as we know	The plan could still change. Al principio means "at first".	Los hablantes de esperanto son, en principio, por lo menos bilingües.	Esperanto speakers are in principle still at least bilingual.
+0234	en el fondo	F	deep down	What is true under the surface.	Lo encontraron en el fondo del río.	It was found at the bottom of the river.
+0235	hoy por hoy	F	at the present time, right now	It's true now but may change.	Hoy por hoy no pienso regresar a mi país.	Under present circumstances, I don't intend to return to my country.
+0236	de antemano	F	beforehand, in advance	Gracias de antemano = thanks in advance.	Muchas gracias de antemano por vuestra colaboración.	Thank you in advance for your cooperation.
+0237	de sobra	F	more than enough	Saber de sobra = to know perfectly well.	Hay sitio de sobra en el desván.	There's plenty of space in the attic.
+0238	de golpe	F	all of a sudden, all at once	Golpe means "hit" or "blow".	La música se detuvo de golpe.	The music stopped abruptly.
+0239	de paso	F	while you're at it, on the way	Doing one thing while doing another.	Llegó de paso a la librería.	He dropped in at the bookstore.
+0240	a escondidas	F	secretly, behind someone's back	From esconder, to hide.	Él me mostró su foto a escondidas.	He secretly showed me her photo.
+0241	a ciegas	F	blindly	Una cita a ciegas = a blind date.	Se conocieron en una cita a ciegas.	They met on a blind date.
+0242	a solas	F	alone, in private	Often about two people talking privately.	Quisiera un tiempo a solas, por favor.	I'd like some time alone, please.
+0243	al borde de	F	on the edge of, on the verge of	Usually something bad: al borde del colapso.	Ella está al borde de una crisis nerviosa.	She is on the verge of a nervous breakdown.
+0244	cara a cara	F	face to face	In person.	Nunca la he visto cara a cara.	I've never met her.
+0245	de cara a	F	with a view to, ahead of	Preparing for something in the future.	Estamos ahorrando de cara a las vacaciones.	We're saving up for the holidays.
+0246	dar por hecho	V	to take for granted, to assume	Same as dar por sentado.	Dimos por hecho que aprobaría el plan.	We took it for granted that he would approve of the plan.
+0247	dar por sentado	V	to take for granted	To assume something without checking.	Di por sentado que era gratis.	I assumed it was free.
+0248	dar a conocer	V	to make known, to announce	Common in the news.	El resultado de las elecciones será dado a conocer mañana.	The result of the election will be announced tomorrow.
+0249	dar lugar a	V	to give rise to, to cause	A formal way to say causar.	Su descuido dio lugar a un accidente.	Her carelessness resulted in an accident.
+0250	dar en el clavo	V	to hit the nail on the head	To say or guess exactly the right thing.	Realmente eso dio en el clavo.	That really hit the spot.
+0251	echar la culpa	V	to blame	Echarle la culpa a alguien = to blame someone.	A mí no me echéis la culpa.	Don't put the blame on me.
+0252	echar a perder	V	to spoil, to ruin	For food, plans or people.	Toda la carne se había echado a perder.	All the meat was bad.
+0253	hacer hincapié	V	to emphasize	Followed by "en".	Deberías hacer hincapié en ese hecho.	You should emphasize that fact.
+0254	hacer frente a	V	to face, to deal with	For problems and difficulties.	Había que hacer frente a aquel conflicto.	The problem had to be faced.
+0255	hacer la vista gorda	V	to turn a blind eye	To pretend not to see something wrong.	El profesor hizo la vista gorda.	The teacher turned a blind eye.
+0256	llevar la contraria	V	to contradict, to disagree on purpose	Arguing just to be difficult.	Da igual lo que diga, ella siempre me lleva la contraria.	It doesn't matter what I say, she always contradicts me.
+0257	meter la pata	V	to put your foot in it, to mess up	Informal. Pata is an animal's leg.	Metió la pata, como hace siempre.	He screwed it up, like he always does.
+0258	poner en marcha	V	to start up, to get going	For machines, projects and plans.	No podía poner en marcha el motor.	He couldn't start the motor.
+0259	poner en duda	V	to question, to cast doubt on	Slightly formal.	Pongo en duda la precisión del informe.	I doubt the accuracy of the report.
+0260	poner de manifiesto	V	to make clear, to reveal	Formal, common in news and essays.	El informe pone de manifiesto varios errores.	The report reveals several mistakes.
+0261	sacar provecho	V	to take advantage of, to benefit from	Followed by "de" or "a".	Deberías leer libros de los que saques provecho.	You should read such books as will benefit you.
+0262	tomar el pelo	V	to pull someone's leg, to tease	¿Me estás tomando el pelo? = Are you kidding me?	Ella te ha tomado el pelo.	You were taken in by her.
+0263	tomar medidas	V	to take measures, to take action	Common in news and politics.	Tenemos que tomar medidas para prevenir la contaminación atmosférica.	We have to take steps to prevent air pollution.
+0264	correr el riesgo	V	to run the risk	Followed by "de".	No quiero correr el riesgo de perderlo.	I don't want to risk losing it.
+0265	cumplir con	V	to fulfill, to comply with	For duties, promises and rules.	Este trabajo no cumple con nuestros requisitos.	This work does not meet our requirements.
+0266	caer bien	V	to be liked, to make a good impression	Works like gustar: me cae bien = I like him (as a person).	No les caigo bien a tus estudiantes.	Your students don't like me.
+0267	caer mal	V	to be disliked	Works like gustar: me cae mal = I don't like him.	Algunos remedios nos caen mal.	Some medicine does us harm.
+0268	estar harto de	V	to be fed up with	Harto changes with the person: harta, hartos, hartas.	Estoy harto de beber jugo de manzana.	I'm sick of drinking apple juice.
+0269	ser capaz de	V	to be able to, to be capable of	Often shows surprise at what someone would do.	Es capaz de hacerlo mejor que yo.	He can do it better than I can.
+0270	ser pan comido	V	to be a piece of cake	Literally "to be eaten bread".	Escalar aquella montaña fue pan comido.	Climbing that mountain was a piece of cake.
+0271	no tener ni idea	V	to have no idea	Stronger than no saber.	No tengo ni idea de cómo suena.	I don't know what it sounds like.
+0272	no tener pelos en la lengua	V	to speak bluntly	Literally "to have no hairs on the tongue".	Mi abuela no tiene pelos en la lengua.	My grandmother doesn't mince her words.
+0273	costar un ojo de la cara	V	to cost an arm and a leg	Literally "to cost an eye from the face".	Costaba un ojo de la cara.	It cost an arm and a leg.
+0274	tirar la toalla	V	to throw in the towel, to give up	From boxing, as in English.	A pesar de nuestro apoyo, decidió tirar la toalla.	In spite of our encouragement, he decided to throw in the towel.
+0275	romper el hielo	V	to break the ice	Same image as in English.	John siempre rompe el hielo en clases.	John always breaks the ice in class.
+0276	a duras penas	F	barely, with great difficulty	It happened, but only just.	El coche subió la cuesta a duras penas.	The car went up the slope with great difficulty.
+0277	en un abrir y cerrar de ojos	F	in the blink of an eye	Literally "in an opening and closing of eyes".	Ocurrió en un abrir y cerrar de ojos.	It happened in the blink of an eye.
+0278	de una vez por todas	F	once and for all	Shows impatience.	Voy a escribirle de una vez por todas.	I will write to him at once.
+0279	hasta cierto punto	F	to a certain extent	You only partly agree.	Hasta cierto punto estoy de acuerdo contigo.	I agree with you to a degree.
+0280	el hecho de que	F	the fact that	Often followed by the subjunctive.	Ignoraba el hecho de que la ciudad había sido destruida.	He was ignorant of the fact that the town had been destroyed.
+0281	a sabiendas de	F	knowing full well	Doing something on purpose, aware of the result.	Salió sin paraguas a sabiendas de que iba a llover.	He went out without an umbrella knowing full well it was going to rain.
+0282	so pena de	F	under penalty of, or else risk	Formal and legal.	Hay que respetar las normas, so pena de recibir una multa.	You must follow the rules, or else risk a fine.
+0283	en aras de	F	for the sake of	Formal.	Cedieron en aras de la paz.	They gave in for the sake of peace.
+0284	en pos de	F	in pursuit of	Formal or literary.	Viajó por el mundo en pos de sus sueños.	She traveled the world in pursuit of her dreams.
+0285	habida cuenta de	F	in view of, considering	Very formal.	Habida cuenta de los resultados, cambiaremos el plan.	In view of the results, we'll change the plan.
+0286	huelga decir	F	needless to say	Formal. Here huelga has nothing to do with a strike.	Huelga decir que estamos muy contentos.	Needless to say, we're very happy.
+0287	no es para menos	F	and no wonder, with good reason	Says a strong reaction is justified.	Está orgullosa, y no es para menos.	She's proud, and with good reason.
+0288	a rajatabla	F	strictly, to the letter	Following rules exactly.	Sigue la receta a rajatabla.	He follows the recipe to the letter.
+0289	a regañadientes	F	reluctantly	Doing something while complaining.	El ladrón a regañadientes admitió su culpabilidad.	The thief reluctantly admitted his guilt.
+0290	a trancas y barrancas	F	with great difficulty	Informal, mostly in Spain.	Terminé el curso a trancas y barrancas.	I finished the course with great difficulty.
+0291	al pie de la letra	F	to the letter, exactly	For following instructions or repeating words.	No te lo tomes al pie de la letra.	Don't take it too literally.
+0292	de buenas a primeras	F	out of the blue	Suddenly and without warning.	De buenas a primeras dejó su trabajo.	Out of the blue, she quit her job.
+0293	de cabo a rabo	F	from start to finish	Often about reading something completely.	Leyó el libro de cabo a rabo.	He read the book from cover to cover.
+0294	por ende	F	therefore, hence	A formal version of por lo tanto.	Es más grande y, por ende, más caro.	It's bigger and therefore more expensive.
+0295	por antonomasia	F	par excellence	The most typical example of its kind.	Es el plato español por antonomasia.	It's the Spanish dish par excellence.
+0296	dar rienda suelta	V	to give free rein	To emotions or imagination.	Dale rienda suelta a tu imaginación.	Give your imagination free rein.
+0297	dar gato por liebre	V	to rip off, to sell a dud	Literally "to give cat for hare".	Me dieron gato por liebre.	They cheated me.
+0298	dar abasto	V	to keep up, to cope	Mostly negative: no doy abasto = I can't keep up.	No doy abasto con tanto trabajo que tengo.	I can't keep up with the amount of work that I have.
+0299	echar leña al fuego	V	to add fuel to the fire	To make a conflict worse.	No digas nada más, no eches leña al fuego.	Don't say anything else; don't add fuel to the fire.
+0300	hacer mella	V	to take its toll, to have an effect	For criticism, tiredness or time.	El cansancio empezó a hacer mella.	The tiredness started to take its toll.
+0301	hacer caso omiso	V	to ignore, to disregard	The formal opposite of hacer caso.	Hicieron caso omiso de sus objeciones.	They set aside her objections.
+0302	ir al grano	V	to get to the point	Literally "to go to the grain".	Vayamos al grano y hablemos de negocios.	Let's get down to brass tacks and talk business.
+0303	poner el dedo en la llaga	V	to touch on a sore point	Literally "to put the finger in the wound".	Tu pregunta puso el dedo en la llaga.	Your question touched on a sore point.
+0304	poner de relieve	V	to highlight	Formal, common in essays.	El estudio pone de relieve la importancia de dormir bien.	The study highlights the importance of sleeping well.
+0305	sacar a colación	V	to bring up (a topic)	For mentioning something in a conversation.	Siempre saca a colación el mismo tema.	He always brings up the same topic.
+0306	sacar de quicio	V	to drive someone crazy	To annoy a lot. Quicio is a door hinge.	El chillido de la puerta me saca de quicio.	The squeaking of the door gets on my nerves.
+0307	salir a la luz	V	to come to light	For secrets and new information.	La verdad saldrá a la luz.	The truth will come out.
+0308	traer sin cuidado	V	to not matter to someone	Me trae sin cuidado = I couldn't care less.	Intenté fingir que me traía sin cuidado.	I tried to pretend that I didn't care.
+0309	caer en saco roto	V	to fall on deaf ears	For advice nobody follows. Literally "to fall in a torn sack".	Mis consejos cayeron en saco roto.	My advice fell on deaf ears.
+0310	brillar por su ausencia	V	to be conspicuously absent	Ironic: literally "to shine by its absence".	Él brillaba por su ausencia.	He was conspicuous by his absence.
+0311	matar dos pájaros de un tiro	V	to kill two birds with one stone	Spanish uses one shot, not one stone.	Así matamos dos pájaros de un tiro.	That way we kill two birds with one stone.
+0312	llover sobre mojado	V	to be one problem on top of another	Literally "to rain on wet ground".	Otra avería: llueve sobre mojado.	Another breakdown: it's one problem after another.
+0313	no dar pie con bola	V	to get everything wrong	Informal.	Hoy no doy pie con bola.	I can't get anything right today.
+0314	en tela de juicio	F	in question, in doubt	Usually with poner or estar.	A este señor nadie le pone en tela de juicio.	He's never questioned.
+0315	a todas luces	F	clearly, obviously	Formal.	A todas luces es cierto.	It's true any way you look at it.
+0316	contra viento y marea	F	against all odds	Literally "against wind and tide".	Contra viento y marea consiguió lo que quería.	He got what he wanted against all odds.
+0317	la verdad es que	F	the truth is that, to be honest	Introduces an honest opinion or a confession. Very common in speech.	La verdad es que no me gusta mucho.	To be honest, I don't like it very much.
+0318	el problema es que	F	the problem is that	Introduces what is wrong.	El problema es que no tenemos tiempo.	The problem is that we don't have time.
