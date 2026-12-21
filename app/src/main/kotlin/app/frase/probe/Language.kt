@@ -11,7 +11,8 @@ object Language {
     val CHUNK = Color.rgb(255, 214, 90)
     val NEW_WORD = Color.rgb(120, 215, 255)
 
-    private var loaded: Highlighter? = null
+    @Volatile var loaded: Highlighter? = null
+        private set
 
     /** Reads the data the first time (a moment's work: not on the main thread). */
     @Synchronized

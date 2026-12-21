@@ -50,7 +50,7 @@ class SubtitleService : Service() {
         private const val SILENT_CHUNKS = 60 // 6 s without any sound
         private const val CLEAR_AFTER_MS = 5000L
         private const val HINT_MS = 4000L
-        private const val CONTROLS_MS = 6000L
+        private const val GEAR_MS = 6000L
     }
 
     private val main = Handler(Looper.getMainLooper())
@@ -178,7 +178,7 @@ class SubtitleService : Service() {
             main.post {
                 ready = true
                 captions?.hint("Listening…", HINT_MS)
-                captions?.showControls(CONTROLS_MS)
+                captions?.showGear(GEAR_MS)
             }
             while (active) queue.poll(200, TimeUnit.MILLISECONDS)?.let { engine.accept(it) }
         } catch (e: Throwable) { // a missing native library is an Error, not an Exception
