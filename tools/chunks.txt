@@ -1,0 +1,344 @@
+# Spanish chunks by level. "~verb" stands for any form of that verb; "a|b" for either word.
+A1 por favor
+A1 muchas gracias
+A1 de nada
+A1 buenos días
+A1 buenas tardes
+A1 buenas noches
+A1 por supuesto
+A1 lo siento
+A1 qué tal
+A1 un poco de
+A1 un poco
+A1 me|te|le|nos|les gusta|gustan
+A1 ~tener hambre
+A1 ~tener sed
+A1 ~tener sueño
+A1 ~tener frío
+A1 ~tener calor
+A1 ~tener años
+A1 por la mañana
+A1 por la tarde
+A1 por la noche
+A1 todos los días
+A1 hay que
+A1 ~tener que
+A1 ~ir a
+A1 cerca de
+A1 lejos de
+A1 al lado de
+A1 hasta luego
+A1 hasta mañana
+A1 fin de semana
+A1 qué hora es
+A1 me|te llamo|llamas
+A1 está bien
+A1 a veces
+A1 también me
+A2 ~tener ganas de
+A2 ~tener miedo
+A2 ~tener razón
+A2 ~tener prisa
+A2 ~tener cuidado
+A2 ~tener suerte
+A2 ~acabar de
+A2 ~volver a
+A2 ~empezar a
+A2 ~dejar de
+A2 ~terminar de
+A2 ~tratar de
+A2 ~hacer falta
+A2 ~hacer frío
+A2 ~hacer calor
+A2 hace mucho tiempo
+A2 hace poco
+A2 hace años
+A2 de vez en cuando
+A2 por ejemplo
+A2 por eso
+A2 por fin
+A2 al final
+A2 al principio
+A2 de repente
+A2 en serio
+A2 de verdad
+A2 sobre todo
+A2 más o menos
+A2 tal vez
+A2 a lo mejor
+A2 en punto
+A2 antes de
+A2 después de
+A2 además de
+A2 a través de
+A2 en vez de
+A2 en lugar de
+A2 para siempre
+A2 otra vez
+A2 una vez
+A2 ya no
+A2 todavía no
+A2 ni siquiera
+A2 lo mismo
+A2 lo que pasa es que
+A2 no pasa nada
+A2 qué pasa
+A2 qué te parece
+A2 me|te|le|nos|les parece que
+A2 me|te|le|nos|les duele|duelen
+A2 me|te|le|nos|les encanta|encantan
+A2 ~estar de acuerdo
+A2 de acuerdo
+A2 ~ir de compras
+A2 ~dar un paseo
+A2 ~hacer cola
+A2 ~hacer ejercicio
+A2 ~echar de menos
+A2 cada vez más
+A2 cada vez menos
+A2 lo más importante
+A2 a tiempo
+A2 en casa de
+A2 por lo menos
+A2 al menos
+A2 desde hace
+A2 me|te|se|nos ~llevar bien
+A2 me|te|se|nos ~llevar mal
+B1 me|te|se|nos ~dar cuenta
+B1 ~darse cuenta
+B1 ~estar a punto de
+B1 a punto de
+B1 ~llevar a cabo
+B1 ~tener en cuenta
+B1 ~tener sentido
+B1 ~tener que ver con
+B1 ~valer la pena
+B1 ~merecer la pena
+B1 ~hacer caso
+B1 ~hacer daño
+B1 ~hacer ilusión
+B1 ~echar una mano
+B1 ~echar un vistazo
+B1 ~dar igual
+B1 ~dar miedo
+B1 ~dar vergüenza
+B1 ~dar pena
+B1 ~dar las gracias
+B1 ~dar una vuelta
+B1 ~tomar una decisión
+B1 ~tomar en serio
+B1 ~ponerse de acuerdo
+B1 me|te|se|nos ~poner de acuerdo
+B1 ~perder el tiempo
+B1 ~pasar por alto
+B1 ~pasar lo bien
+B1 pasarlo bien
+B1 ~seguir adelante
+B1 ~salir adelante
+B1 ~quedar claro
+B1 ~soler ser
+B1 sin embargo
+B1 no obstante
+B1 por lo tanto
+B1 por tanto
+B1 es decir
+B1 o sea
+B1 en cambio
+B1 en realidad
+B1 en general
+B1 en cuanto a
+B1 en cuanto
+B1 a pesar de
+B1 a partir de
+B1 a causa de
+B1 debido a
+B1 gracias a
+B1 con tal de
+B1 siempre y cuando
+B1 a menos que
+B1 a no ser que
+B1 así que
+B1 ya que
+B1 puesto que
+B1 para que
+B1 sin que
+B1 antes de que
+B1 hasta que
+B1 mientras tanto
+B1 de todas formas
+B1 de todos modos
+B1 de todas maneras
+B1 en todo caso
+B1 en cualquier caso
+B1 por si acaso
+B1 por cierto
+B1 por desgracia
+B1 por suerte
+B1 por lo general
+B1 por otro lado
+B1 por un lado
+B1 por otra parte
+B1 al fin y al cabo
+B1 hoy en día
+B1 a menudo
+B1 a diario
+B1 en seguida
+B1 de pronto
+B1 poco a poco
+B1 tarde o temprano
+B1 de memoria
+B1 a propósito
+B1 sin querer
+B1 en broma
+B1 ojalá que
+B1 qué va
+B1 ni idea
+B1 vale la pena
+B1 lo antes posible
+B1 cuanto antes
+B1 hasta ahora
+B1 a la vez
+B1 al mismo tiempo
+B1 de hecho
+B1 a ver si
+B1 menos mal
+B1 a mi|tu|su juicio
+B1 en mi|tu|su opinión
+B1 desde mi|tu|su punto de vista
+B1 lo de siempre
+B1 como si
+B2 a medida que
+B2 a lo largo de
+B2 a raíz de
+B2 a base de
+B2 a costa de
+B2 a favor de
+B2 en contra de
+B2 en función de
+B2 en torno a
+B2 en vista de
+B2 con respecto a
+B2 con el fin de
+B2 a fin de cuentas
+B2 a grandes rasgos
+B2 de ahí que
+B2 dado que
+B2 siendo así
+B2 aun así
+B2 aun cuando
+B2 por más que
+B2 por mucho que
+B2 pase lo que pase
+B2 sea como sea
+B2 ni mucho menos
+B2 en absoluto
+B2 en definitiva
+B2 en resumen
+B2 en principio
+B2 en el fondo
+B2 al fin y al cabo
+B2 hoy por hoy
+B2 de antemano
+B2 de sobra
+B2 de golpe
+B2 de paso
+B2 a escondidas
+B2 a ciegas
+B2 a solas
+B2 al alcance de
+B2 al borde de
+B2 cara a cara
+B2 de cara a
+B2 ~dar por hecho
+B2 ~dar por sentado
+B2 ~dar a conocer
+B2 ~dar lugar a
+B2 ~dar en el clavo
+B2 ~dar la lata
+B2 ~echar la culpa
+B2 ~echar a perder
+B2 ~hacer hincapié
+B2 ~hacer frente a
+B2 ~hacer la vista gorda
+B2 ~llevar la contraria
+B2 ~meter la pata
+B2 ~meterse en líos
+B2 ~poner en marcha
+B2 ~poner en duda
+B2 ~poner de manifiesto
+B2 ~quedar en ridículo
+B2 ~sacar provecho
+B2 ~sacar partido
+B2 ~salir se con la suya
+B2 ~tener ganas
+B2 ~tomar el pelo
+B2 ~tomar medidas
+B2 ~correr el riesgo
+B2 ~cumplir con
+B2 ~caer bien
+B2 ~caer mal
+B2 ~estar harto|harta de
+B2 ~estar hasta las narices
+B2 ~ser capaz de
+B2 ~ser pan comido
+B2 no ~tener pelos en la lengua
+B2 no ~tener ni idea
+B2 ~costar un ojo de la cara
+B2 ~tirar la toalla
+B2 ~romper el hielo
+B2 a duras penas
+B2 en un abrir y cerrar de ojos
+B2 de una vez por todas
+B2 dicho de otro modo
+B2 hasta cierto punto
+B2 tanto es así
+B2 ni que decir tiene
+B2 el hecho de que
+C1 a sabiendas de
+C1 a tenor de
+C1 so pena de
+C1 en aras de
+C1 en pos de
+C1 habida cuenta de
+C1 huelga decir
+C1 si bien es cierto
+C1 no es para menos
+C1 a rajatabla
+C1 a regañadientes
+C1 a trancas y barrancas
+C1 al pie de la letra
+C1 de buenas a primeras
+C1 de pacotilla
+C1 de cabo a rabo
+C1 por ende
+C1 por antonomasia
+C1 ~dar rienda suelta
+C1 ~dar gato por liebre
+C1 ~dar abasto
+C1 ~echar leña al fuego
+C1 ~hacer mella
+C1 ~hacer caso omiso
+C1 ~andar se por las ramas
+C1 ~ir al grano
+C1 ~poner el dedo en la llaga
+C1 ~poner de relieve
+C1 ~poner trabas
+C1 ~sacar a colación
+C1 ~sacar de quicio
+C1 ~salir a la luz
+C1 ~traer sin cuidado
+C1 ~traer a colación
+C1 ~tener en vilo
+C1 ~estar en el quid
+C1 ~estar en ascuas
+C1 ~caer en saco roto
+C1 ~quedar se de piedra
+C1 ~brillar por su ausencia
+C1 ~matar dos pájaros de un tiro
+C1 ~llover sobre mojado
+C1 no ~dar pie con bola
+C1 no ~andar con rodeos
+C1 en tela de juicio
+C1 a todas luces
+C1 de armas tomar
+C1 contra viento y marea

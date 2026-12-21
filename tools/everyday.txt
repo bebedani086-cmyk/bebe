@@ -1,0 +1,17 @@
+# Everyday words that learners meet early, even though they are rarer in the news and online text.
+A1: hola adiós gracias perdón casa cocina baño cama mesa silla puerta ventana habitación dormitorio salón piso apartamento coche carro autobús tren avión bicicleta calle tienda mercado supermercado restaurante escuela universidad hospital hotel playa parque ciudad pueblo
+A1: madre padre mamá papá hermano hermana hijo hija abuelo abuela tío tía primo prima amigo amiga novio novia esposo esposa marido bebé niño niña chico chica familia vecino profesor profesora estudiante médico
+A1: agua leche café té zumo jugo cerveza vino pan queso huevo carne pollo pescado arroz fruta verdura manzana naranja plátano tomate patata papa ensalada sopa azúcar sal desayuno almuerzo cena desayunar almorzar cenar cocinar beber comer
+A1: rojo azul verde amarillo negro blanco gris marrón rosa lunes martes miércoles jueves viernes sábado domingo enero febrero marzo abril mayo junio julio agosto septiembre octubre noviembre diciembre primavera verano otoño invierno
+A1: camisa camiseta pantalón falda vestido zapato ropa abrigo sombrero cabeza mano pie ojo boca nariz oreja brazo pierna pelo perro gato pájaro caballo sol lluvia nieve viento frío calor
+A1: hablar escuchar leer escribir estudiar aprender bailar cantar correr caminar nadar dormir viajar cocinar limpiar lavar comprar jugar abrir cerrar llamar libro lápiz bolígrafo papel cuaderno teléfono ordenador computadora reloj llave foto película música
+A1: grande pequeño alto bajo gordo delgado feo bonito guapo joven viejo nuevo feliz triste cansado enfermo contento simpático barato caro caliente fácil difícil aburrido divertido rico hoy ayer mañana semana mes minuto hora español inglés ocupado
+A2: cuchara cuchillo tenedor plato vaso taza botella nevera refrigerador horno lámpara espejo sofá armario estantería escalera ascensor jardín garaje techo pared suelo toalla jabón ducha ducharse cepillo manta almohada basura
+A2: ajo cebolla zanahoria lechuga limón uva fresa piña sandía chocolate helado pastel galleta mantequilla aceite pimienta jamón cerdo receta camarero cocinero cuenta propina menú postre bebida sabroso picante dulce salado
+A2: chaqueta bufanda guante calcetín bota gafas bolsillo cinturón corbata bolso mochila maleta pasaporte billete vuelo aeropuerto estación parada mapa equipaje viaje turista vacaciones montaña río lago bosque isla
+A2: garganta estómago espalda rodilla dedo diente cuello hombro fiebre tos gripe resfriado dolor pastilla medicina enfermera farmacia sano doler
+A2: tímido amable perezoso trabajador inteligente tonto gracioso celoso enojado enfadado nervioso preocupado sorprendido orgulloso tranquilo ruidoso limpio sucio vacío lleno roto mojado seco
+A2: nublado tormenta niebla nube cielo estrella luna árbol flor hierba vaca oveja gallina conejo pez mosca araña oso león ratón
+A2: levantarse acostarse despertar vestirse peinarse cepillar cortar romper prestar regalar regalo cumpleaños fiesta invitar olvidar recordar gritar llorar reír sonreír besar abrazar abrazo beso alquilar alquiler ahorrar gastar pagar vender probar cocinar
+A2: carnicería panadería biblioteca librería museo iglesia banco correo oficina jefe empleado cartero bombero policía abogado peluquero cantante actor actriz periodista
+A2: deberes tarea examen nota asignatura pizarra bandera idioma alumno alumna aula goma tijeras pegar dibujar dibujo pintar sello sobre cartel

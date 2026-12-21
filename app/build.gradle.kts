@@ -11,8 +11,8 @@ android {
         applicationId = "app.frase.probe"
         minSdk = 29 // Android 10: the first version that lets an app hear other apps' audio
         targetSdk = 35
-        versionCode = 2
-        versionName = "0.2"
+        versionCode = 3
+        versionName = "0.3"
         ndk { abiFilters += listOf("arm64-v8a", "armeabi-v7a") } // phones only
     }
 

@@ -4,17 +4,20 @@ import android.Manifest
 import android.app.Activity
 import android.content.Intent
 import android.content.pm.PackageManager
+import android.content.res.ColorStateList
 import android.graphics.Color
 import android.graphics.Typeface
 import android.graphics.drawable.GradientDrawable
 import android.graphics.drawable.RippleDrawable
-import android.content.res.ColorStateList
 import android.media.projection.MediaProjectionConfig
 import android.media.projection.MediaProjectionManager
 import android.net.Uri
 import android.os.Build
 import android.os.Bundle
 import android.provider.Settings
+import android.text.SpannableString
+import android.text.style.ForegroundColorSpan
+import android.text.style.UnderlineSpan
 import android.util.TypedValue
 import android.view.Gravity
 import android.view.ViewGroup
@@ -22,12 +25,13 @@ import android.widget.LinearLayout
 import android.widget.ScrollView
 import android.widget.TextView
 
-/** One button: start or stop the subtitles. Below it, the latest lines. */
+/** Pick a level, start or stop the subtitles, and look back at the latest lines. */
 class MainActivity : Activity() {
 
     private lateinit var body: LinearLayout
     private var waitingForOverlay = false
     private var note: String? = null
+    private var highlighter: Highlighter? = null
 
     private val captureRequest = 7
     private val permRequest = 8
@@ -47,6 +51,13 @@ class MainActivity : Activity() {
             fitsSystemWindows = true
             addView(body)
         })
+        Thread {
+            val h = Language.highlighter(this)
+            runOnUiThread {
+                highlighter = h
+                if (!isDestroyed) render()
+            }
+        }.start()
     }
 
     override fun onResume() {
@@ -65,6 +76,10 @@ class MainActivity : Activity() {
     private fun next() {
         note = null
         when {
+            Prefs.level(this) == 0 -> {
+                note = "First choose your Spanish level."
+                render()
+            }
             !audioOk -> {
                 val wanted = mutableListOf(Manifest.permission.RECORD_AUDIO)
                 if (Build.VERSION.SDK_INT >= 33) wanted.add(Manifest.permission.POST_NOTIFICATIONS)
@@ -118,12 +133,16 @@ class MainActivity : Activity() {
             setOnClickListener { if (SubtitleService.running) stop() else next() }
         })
         note?.let { body.addView(label(it, 15f, yellow, 16)) }
+        addLevels()
 
         val lines = Transcript.lines(this)
         if (lines.isNotEmpty()) {
             body.addView(label("Recent", 14f, soft, 40))
             lines.takeLast(30).reversed().forEach { line ->
-                body.addView(label(line, 17f, Color.WHITE, 12).apply { setTextIsSelectable(true) })
+                body.addView(label("", 17f, Color.WHITE, 12).apply {
+                    text = Language.style(line, highlighter, Prefs.level(this@MainActivity))
+                    setTextIsSelectable(true)
+                })
             }
             body.addView(label("Clear", 15f, soft, 16).apply {
                 gravity = Gravity.CENTER
@@ -134,6 +153,51 @@ class MainActivity : Activity() {
                 }
             })
         }
+    }
+
+    private fun addLevels() {
+        val level = Prefs.level(this)
+        body.addView(label("My Spanish level", 14f, soft, 36))
+        val row = LinearLayout(this).apply {
+            layoutParams = LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT).apply { topMargin = dp(10) }
+        }
+        LEVELS.forEachIndexed { i, (name, _) ->
+            val chosen = level == i + 1
+            row.addView(label(name, 17f, if (chosen) dark else Color.WHITE, 0).apply {
+                typeface = Typeface.DEFAULT_BOLD
+                gravity = Gravity.CENTER
+                minHeight = dp(48)
+                isSelected = chosen
+                background = GradientDrawable().apply {
+                    cornerRadius = dp(14).toFloat()
+                    setColor(if (chosen) yellow else Color.rgb(38, 42, 54))
+                }
+                setOnClickListener {
+                    Prefs.setLevel(this@MainActivity, i + 1)
+                    note = null
+                    render()
+                }
+                layoutParams = LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1f).apply { if (i > 0) marginStart = dp(8) }
+            })
+        }
+        body.addView(row)
+        if (level > 0) body.addView(label(LEVELS[level - 1].second, 15f, soft, 10))
+
+        val key = SpannableString("Useful phrase     New word")
+        key.setSpan(ForegroundColorSpan(Language.CHUNK), 0, 13, 0)
+        key.setSpan(UnderlineSpan(), 0, 13, 0)
+        key.setSpan(ForegroundColorSpan(Language.NEW_WORD), 18, key.length, 0)
+        body.addView(label("", 16f, Color.WHITE, 20).apply { text = key })
+    }
+
+    private companion object {
+        val LEVELS = listOf(
+            "A1" to "Beginner",
+            "A2" to "Elementary: simple everyday Spanish",
+            "B1" to "Intermediate: I follow clear, slow Spanish",
+            "B2" to "Upper intermediate: I follow most videos",
+            "C1" to "Advanced: I miss only rare words",
+        )
     }
 
     @Deprecated("Plain Activity, no AndroidX")
