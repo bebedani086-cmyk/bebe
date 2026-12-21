@@ -16,8 +16,8 @@ import android.widget.TextView
 /** Flashcards: see the Spanish, think, check, and say whether you knew it. */
 class PracticeActivity : Activity() {
 
-    private lateinit var top: LinearLayout
-    private lateinit var bottom: LinearLayout
+    private lateinit var content: LinearLayout
+    private lateinit var buttons: LinearLayout
     private val queue = ArrayDeque<Practice.Card>()
     private var total = 0
     private var done = 0
@@ -30,15 +30,15 @@ class PracticeActivity : Activity() {
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
-        top = column()
-        bottom = column()
+        content = column()
+        buttons = column()
         setContentView(column().apply {
             setBackgroundColor(dark)
             fitsSystemWindows = true
             val inside = column().apply {
                 setPadding(dp(24), dp(16), dp(24), dp(20))
-                addView(ScrollView(context).apply { addView(top) }, LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, 0, 1f))
-                addView(bottom)
+                addView(ScrollView(context).apply { addView(content) }, LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, 0, 1f))
+                addView(buttons)
             }
             addView(inside, LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT))
         })
@@ -68,8 +68,8 @@ class PracticeActivity : Activity() {
     }
 
     private fun ask(card: Practice.Card, answered: Boolean) {
-        top.removeAllViews()
-        bottom.removeAllViews()
+        content.removeAllViews()
+        buttons.removeAllViews()
         val row = LinearLayout(this).apply { gravity = Gravity.CENTER_VERTICAL }
         row.addView(label("$done of $total learned", 15f, soft), LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1f))
         row.addView(label("✕", 20f, light).apply {
@@ -77,32 +77,32 @@ class PracticeActivity : Activity() {
             contentDescription = "Close practice"
             setOnClickListener { finish() }
         }, LinearLayout.LayoutParams(dp(48), dp(48)))
-        top.addView(row)
+        content.addView(row)
 
         val color = if (card.phrase == null) Language.NEW_WORD else Language.phraseColor(card.phrase)
-        top.add(label(card.text, 34f, color).apply {
+        content.add(label(card.text, 34f, color).apply {
             typeface = Typeface.DEFAULT_BOLD
             gravity = Gravity.CENTER
         }, 56)
-        card.example?.let { e -> top.add(label(e.spanish, 19f, Color.WHITE).apply { gravity = Gravity.CENTER }, 20) }
+        card.example?.let { e -> content.add(label(e.spanish, 19f, Color.WHITE).apply { gravity = Gravity.CENTER }, 20) }
         if (!answered) {
-            bottom.add(button("Show answer", yellow, dark) { ask(card, true) }, 0)
+            buttons.add(button("Show answer", yellow, dark) { ask(card, true) }, 0)
             return
         }
         card.example?.let { e ->
-            top.add(label(e.english, 16f, soft).apply {
+            content.add(label(e.english, 16f, soft).apply {
                 gravity = Gravity.CENTER
                 setTypeface(null, Typeface.ITALIC)
             }, 4)
         }
-        top.add(label(card.meaning, 22f, Color.WHITE).apply { gravity = Gravity.CENTER }, 36)
-        card.phrase?.let { p -> top.add(label(p.note, 16f, light).apply { gravity = Gravity.CENTER }, 12) }
-        bottom.add(button("I know it", yellow, dark) {
+        content.add(label(card.meaning, 22f, Color.WHITE).apply { gravity = Gravity.CENTER }, 36)
+        card.phrase?.let { p -> content.add(label(p.note, 16f, light).apply { gravity = Gravity.CENTER }, 12) }
+        buttons.add(button("I know it", yellow, dark) {
             Practice.known(this, queue.removeFirst())
             done++
             next()
         }, 0)
-        bottom.add(button("Still learning", panel, Color.WHITE) {
+        buttons.add(button("Still learning", panel, Color.WHITE) {
             // It comes back later in this session.
             queue.addLast(queue.removeFirst().also { Practice.notYet(this, it) })
             next()
@@ -110,9 +110,9 @@ class PracticeActivity : Activity() {
     }
 
     private fun finished() {
-        top.removeAllViews()
-        bottom.removeAllViews()
-        top.add(label(if (total > 0) "Well done!" else "Nothing to practice yet", 30f, Color.WHITE).apply {
+        content.removeAllViews()
+        buttons.removeAllViews()
+        content.add(label(if (total > 0) "Well done!" else "Nothing to practice yet", 30f, Color.WHITE).apply {
             typeface = Typeface.DEFAULT_BOLD
             gravity = Gravity.CENTER
         }, 120)
@@ -121,8 +121,8 @@ class PracticeActivity : Activity() {
             total == 1 -> "You learned 1 word. It will come back in a few days so you don’t forget it."
             else -> "You learned $total words and phrases. They will come back in a few days so you don’t forget them."
         }
-        top.add(label(text, 17f, light).apply { gravity = Gravity.CENTER }, 12)
-        bottom.add(button("Done", yellow, dark) { finish() }, 0)
+        content.add(label(text, 17f, light).apply { gravity = Gravity.CENTER }, 12)
+        buttons.add(button("Done", yellow, dark) { finish() }, 0)
     }
 
     private fun column() = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL }
