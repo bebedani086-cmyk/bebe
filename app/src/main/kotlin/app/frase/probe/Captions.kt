@@ -2,6 +2,7 @@ package app.frase.probe
 
 import android.annotation.SuppressLint
 import android.app.Service
+import android.content.Intent
 import android.graphics.Color
 import android.graphics.PixelFormat
 import android.graphics.Point
@@ -68,15 +69,13 @@ class Captions(private val ctx: Service, private val onStop: () -> Unit) {
         addView(row(*levelButtons.toTypedArray()), LinearLayout.LayoutParams(WRAP, WRAP).apply { topMargin = dp(8) })
     }
 
-    // The gear sits beside the captions; an equal gap on the left keeps the text centred.
+    // Home and the gear sit beside the captions; an equal gap on the left keeps the text centred.
     private val gap = View(ctx).apply { visibility = View.GONE }
-    private val gear = ImageView(ctx).apply {
-        setImageResource(R.drawable.ic_gear)
-        contentDescription = "Subtitle settings"
-        setPadding(dp(8), dp(8), dp(8), dp(8))
-        background = InsetDrawable(box(Color.argb(200, 0, 0, 0), 16), dp(3))
+    private val gear = LinearLayout(ctx).apply {
+        orientation = LinearLayout.VERTICAL
         visibility = View.GONE
-        setOnClickListener { toggleSettings() }
+        addView(icon(R.drawable.ic_home, "Open Frase to practice") { goHome() })
+        addView(icon(R.drawable.ic_gear, "Subtitle settings") { toggleSettings() })
     }
     private val root = LinearLayout(ctx).apply {
         orientation = LinearLayout.VERTICAL
@@ -84,10 +83,10 @@ class Captions(private val ctx: Service, private val onStop: () -> Unit) {
         addView(settings, LinearLayout.LayoutParams(WRAP, WRAP).apply { bottomMargin = dp(6) })
         addView(
             LinearLayout(ctx).apply {
-                gravity = Gravity.CENTER
+                gravity = Gravity.BOTTOM
                 addView(gap, LinearLayout.LayoutParams(dp(SIDE), 1))
                 addView(caption, LinearLayout.LayoutParams(WRAP, WRAP))
-                addView(gear, LinearLayout.LayoutParams(dp(SIDE), dp(SIDE)))
+                addView(gear, LinearLayout.LayoutParams(dp(SIDE), WRAP))
             },
             LinearLayout.LayoutParams(WRAP, WRAP),
         )
@@ -241,6 +240,16 @@ class Captions(private val ctx: Service, private val onStop: () -> Unit) {
         if (!failed) main.postDelayed(hideGear, ms)
     }
 
+    private fun goHome() {
+        closeCard(resume = false)
+        mediaKey(KeyEvent.KEYCODE_MEDIA_PAUSE)
+        ctx.startActivity(
+            Intent(ctx, MainActivity::class.java)
+                .addFlags(Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_CLEAR_TOP or Intent.FLAG_ACTIVITY_SINGLE_TOP)
+                .putExtra(MainActivity.EXTRA_FROM_VIDEO, true),
+        )
+    }
+
     private fun toggleSettings() {
         val open = settings.visibility == View.GONE
         closeCard()
@@ -349,7 +358,7 @@ class Captions(private val ctx: Service, private val onStop: () -> Unit) {
         if (c.view.isAttachedToWindow) wm.updateViewLayout(c.view, p) else if (c.view.parent == null) wm.addView(c.view, p)
     }
 
-    private fun closeCard() {
+    private fun closeCard(resume: Boolean = true) {
         val c = card ?: return
         card = null
         tapped = null
@@ -363,7 +372,7 @@ class Captions(private val ctx: Service, private val onStop: () -> Unit) {
             it()
         }
         main.removeCallbacks(checkPaused)
-        if (pausedVideo) mediaKey(KeyEvent.KEYCODE_MEDIA_PLAY)
+        if (pausedVideo && resume) mediaKey(KeyEvent.KEYCODE_MEDIA_PLAY)
         pausedVideo = false
     }
 
@@ -475,6 +484,15 @@ class Captions(private val ctx: Service, private val onStop: () -> Unit) {
     private fun box(color: Int, radius: Int) = GradientDrawable().apply {
         cornerRadius = dp(radius).toFloat()
         setColor(color)
+    }
+
+    private fun icon(image: Int, name: String, onClick: () -> Unit) = ImageView(ctx).apply {
+        setImageResource(image)
+        contentDescription = name
+        setPadding(dp(8), dp(8), dp(8), dp(8))
+        background = InsetDrawable(box(Color.argb(200, 0, 0, 0), 16), dp(3))
+        layoutParams = LinearLayout.LayoutParams(dp(SIDE), dp(SIDE))
+        setOnClickListener { onClick() }
     }
 
     private fun row(vararg views: View) = LinearLayout(ctx).apply {

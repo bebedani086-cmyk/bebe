@@ -21,6 +21,7 @@ import android.os.Bundle
 import android.provider.Settings
 import android.text.SpannableString
 import android.text.style.ForegroundColorSpan
+import android.text.style.RelativeSizeSpan
 import android.text.style.StyleSpan
 import android.text.style.UnderlineSpan
 import android.util.TypedValue
@@ -40,6 +41,7 @@ class MainActivity : Activity() {
     private var waitingForOverlay = false
     private var note: String? = null
     private var allWords = false
+    private var fromVideo = false
 
     private val captureRequest = 7
     private val permRequest = 8
@@ -50,6 +52,7 @@ class MainActivity : Activity() {
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
+        fromVideo = intent.getBooleanExtra(EXTRA_FROM_VIDEO, false)
         body = LinearLayout(this).apply {
             orientation = LinearLayout.VERTICAL
             setPadding(dp(24), dp(24), dp(24), dp(24))
@@ -73,6 +76,12 @@ class MainActivity : Activity() {
             if (overlayOk) next() else note = "Turn on “Display over other apps” for Frase, so subtitles can sit on top of your videos."
         }
         render()
+    }
+
+    override fun onNewIntent(intent: Intent) {
+        super.onNewIntent(intent)
+        fromVideo = intent.getBooleanExtra(EXTRA_FROM_VIDEO, false)
+        if (fromVideo) (body.parent as ScrollView).scrollTo(0, 0)
     }
 
     override fun onPause() {
@@ -132,6 +141,17 @@ class MainActivity : Activity() {
         val on = SubtitleService.running
         body.addView(label("Frase", 34f, Color.WHITE, 24).apply { typeface = Typeface.DEFAULT_BOLD })
         body.addView(label(if (on) "Subtitles are on. Open a video." else "Spanish subtitles for any video", 17f, soft, 4))
+        if (fromVideo && on) {
+            body.addView(label("← Back to my video", 17f, yellow, 12).apply {
+                gravity = Gravity.CENTER_VERTICAL
+                minHeight = dp(48)
+                setOnClickListener {
+                    fromVideo = false
+                    moveTaskToBack(true) // the video app is right behind
+                }
+            })
+            addPractice()
+        }
         body.addView(label(if (on) "Stop" else "Start subtitles", 19f, if (on) Color.WHITE else dark, 32).apply {
             typeface = Typeface.DEFAULT_BOLD
             gravity = Gravity.CENTER
@@ -144,6 +164,7 @@ class MainActivity : Activity() {
             setOnClickListener { if (SubtitleService.running) stop() else next() }
         })
         note?.let { body.addView(label(it, 15f, yellow, 16)) }
+        if (!(fromVideo && on)) addPractice()
         addLevels()
         addTextSize()
 
@@ -204,6 +225,32 @@ class MainActivity : Activity() {
         addColor("ahorrar", "a word that may be new for you", Language.NEW_WORD, false)
         addColor("casa", "everything else", Color.WHITE, false)
         body.addView(label("Tap any word in the subtitles to see what it means.", 15f, soft, 10))
+    }
+
+    private fun addPractice() {
+        val data = Language.loaded ?: return
+        val count = Practice.ready(this, data).size
+        body.addView(label("", 19f, Color.WHITE, 16).apply {
+            val title = "Practice my words"
+            val sub = when (count) {
+                0 -> "Nothing to review right now"
+                1 -> "1 word ready"
+                else -> "$count words and phrases ready"
+            }
+            text = SpannableString("$title\n$sub").apply {
+                setSpan(StyleSpan(Typeface.BOLD), 0, title.length, 0)
+                setSpan(RelativeSizeSpan(0.78f), title.length, length, 0)
+                setSpan(ForegroundColorSpan(soft), title.length, length, 0)
+            }
+            gravity = Gravity.CENTER
+            minHeight = dp(76)
+            background = GradientDrawable().apply {
+                cornerRadius = dp(20).toFloat()
+                setColor(Color.rgb(28, 32, 44))
+                setStroke(dp(2), Language.NEW_WORD)
+            }
+            setOnClickListener { startActivity(Intent(this@MainActivity, PracticeActivity::class.java)) }
+        })
     }
 
     private fun addColor(example: String, means: String, color: Int, underline: Boolean) {
@@ -313,13 +360,14 @@ class MainActivity : Activity() {
         body.addView(row)
     }
 
-    private companion object {
-        const val CREDITS = "Word meanings: Wiktionary (en.wiktionary.org), CC BY-SA 4.0, shortened, collected by github.com/doozan/spanish_data.\n\n" +
+    companion object {
+        const val EXTRA_FROM_VIDEO = "from_video"
+        private const val CREDITS = "Word meanings: Wiktionary (en.wiktionary.org), CC BY-SA 4.0, shortened, collected by github.com/doozan/spanish_data.\n\n" +
             "Example sentences: Tatoeba (tatoeba.org) and its contributors, CC BY 2.0 FR.\n\n" +
             "Word levels: estimated from wordfreq by Robyn Speer, CC BY-SA 4.0.\n\n" +
             "Speech recognition: Kroko ASR by Banafo, running on sherpa-onnx (Apache 2.0)."
 
-        val LEVELS = listOf(
+        private val LEVELS = listOf(
             "A1" to "Beginner",
             "A2" to "Elementary: simple everyday Spanish",
             "B1" to "Intermediate: I follow clear, slow Spanish",
