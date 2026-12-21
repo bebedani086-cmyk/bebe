@@ -35,7 +35,6 @@ class Captions(private val ctx: Service, private val onStop: () -> Unit) {
     private val display = ctx.getSystemService(DisplayManager::class.java).getDisplay(Display.DEFAULT_DISPLAY)
 
     private val caption = TextView(ctx).apply {
-        setTextSize(TypedValue.COMPLEX_UNIT_SP, 20f)
         setTextColor(Color.WHITE)
         gravity = Gravity.CENTER
         maxLines = 2
@@ -49,7 +48,11 @@ class Captions(private val ctx: Service, private val onStop: () -> Unit) {
         setPadding(0, 0, 0, dp(6))
         visibility = View.GONE
         addView(spotButton)
-        addView(button("✕ Stop") { onStop() }, LinearLayout.LayoutParams(WRAP, WRAP).apply { marginStart = dp(8) })
+        listOf(
+            button("A−") { resize(-1) }.apply { contentDescription = "Smaller text" },
+            button("A+") { resize(1) }.apply { contentDescription = "Bigger text" },
+            button("✕") { onStop() }.apply { contentDescription = "Stop subtitles" },
+        ).forEach { addView(it, LinearLayout.LayoutParams(WRAP, WRAP).apply { marginStart = dp(8) }) }
     }
     private val root = LinearLayout(ctx).apply {
         orientation = LinearLayout.VERTICAL
@@ -71,6 +74,8 @@ class Captions(private val ctx: Service, private val onStop: () -> Unit) {
         if (Build.VERSION.SDK_INT >= 30) fitInsetsTypes = 0 // measure from the real edge of the screen
     }
 
+    private var size = 0
+    private var sentence: CharSequence = ""
     private var lastLine: CharSequence? = null
     private var speaking = false
     private var failed = false
@@ -83,6 +88,7 @@ class Captions(private val ctx: Service, private val onStop: () -> Unit) {
 
     init {
         makeTouchable()
+        applySize()
         place()
         wm.addView(root, params)
     }
@@ -90,27 +96,54 @@ class Captions(private val ctx: Service, private val onStop: () -> Unit) {
     /** Shows the sentence so far. Only its last two lines are visible, and a full line never re-wraps. */
     fun show(text: CharSequence, done: Boolean, clearAfterMs: Long) {
         if (failed) return
-        val room = params.width - caption.paddingLeft - caption.paddingRight - dp(2)
-        val lines = Lines.wrap(text.toString()) { caption.paint.measureText(it) <= room }
-            .map { text.subSequence(it.first, it.last + 1) }
+        applySize()
+        val lines = wrap(text)
         if (lines.isEmpty()) return
-        val shown = SpannableStringBuilder()
-        (listOfNotNull(lastLine) + lines).takeLast(2).forEach {
-            if (shown.isNotEmpty()) shown.append("\n")
-            shown.append(it)
-        }
-        if (done) lastLine = lines.last()
+        sentence = text
         speaking = true
-        put(shown, clearAfterMs)
+        put(lastTwo(listOfNotNull(lastLine) + lines), clearAfterMs)
+        if (done) lastLine = lines.last()
+    }
+
+    private fun wrap(text: CharSequence): List<CharSequence> {
+        val room = params.width - caption.paddingLeft - caption.paddingRight - dp(2)
+        return Lines.wrap(text.toString()) { caption.paint.measureText(it) <= room }
+            .map { text.subSequence(it.first, it.last + 1) }
+    }
+
+    private fun lastTwo(lines: List<CharSequence>) = SpannableStringBuilder().apply {
+        lines.takeLast(2).forEach {
+            if (isNotEmpty()) append("\n")
+            append(it)
+        }
+    }
+
+    /** Picks up the chosen size, which can also change on the main screen. */
+    private fun applySize() {
+        val wanted = Prefs.textSize(ctx)
+        if (wanted == size) return
+        size = wanted
+        lastLine = null // it was cut to fit the old size
+        caption.setTextSize(TypedValue.COMPLEX_UNIT_SP, size.toFloat())
+    }
+
+    private fun resize(steps: Int) {
+        Prefs.changeTextSize(ctx, steps)
+        applySize()
+        if (speaking) put(lastTwo(wrap(sentence)), 5000) else hint("Subtítulos", 3000)
+        showControls(5000)
     }
 
     /** A short message for when there is no speech to show. [ms] 0 keeps it until something replaces it. */
     fun hint(text: String, ms: Long) {
-        if (!speaking && !failed) put(text, ms)
+        if (speaking || failed) return
+        applySize()
+        put(text, ms)
     }
 
     fun fail(text: String) {
         failed = true
+        caption.setTextSize(TypedValue.COMPLEX_UNIT_SP, 18f)
         caption.maxLines = 4
         put(text, 0)
         main.removeCallbacks(hideControls)
@@ -170,18 +203,19 @@ class Captions(private val ctx: Service, private val onStop: () -> Unit) {
             Spot.TALL -> s.y * 22 / 100 // above the names and buttons in TikTok and Reels
             Spot.WIDE -> s.y - statusBar() - s.x * 9 / 16 + dp(6) // the bottom edge of a 16:9 video at the top
         }
+        lastLine = null // the room for a line may have changed
         // An exact width: with "wrap content" Android would squeeze the lines to a dialog's width.
         params.width = min(s.x * 92 / 100, dp(640))
         params.y = (Prefs.height(ctx, spot) ?: normal).coerceIn(0, max(0, s.y - dp(60)))
         spotButton.visibility = if (spot == Spot.SIDEWAYS) View.GONE else View.VISIBLE
-        spotButton.text = if (spot == Spot.WIDE) "↓ TikTok, Reels" else "↑ YouTube"
+        spotButton.text = if (spot == Spot.WIDE) "↓ Lower" else "↑ Higher"
         update()
     }
 
     private fun switchSpot() {
         Prefs.setSpot(ctx, if (Prefs.spot(ctx) == Spot.WIDE) Spot.TALL else Spot.WIDE)
         place()
-        showControls(3000)
+        showControls(5000)
     }
 
     private fun update() {
@@ -233,7 +267,7 @@ class Captions(private val ctx: Service, private val onStop: () -> Unit) {
     private fun button(label: String, onClick: () -> Unit) = TextView(ctx).apply {
         text = label
         setTextColor(Color.WHITE)
-        setTextSize(TypedValue.COMPLEX_UNIT_SP, 15f)
+        setTextSize(TypedValue.COMPLEX_UNIT_DIP, 16f) // not sp: the row must fit on small phones
         gravity = Gravity.CENTER
         minHeight = dp(44)
         setPadding(dp(16), 0, dp(16), 0)

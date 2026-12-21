@@ -140,6 +140,7 @@ class MainActivity : Activity() {
         })
         note?.let { body.addView(label(it, 15f, yellow, 16)) }
         addLevels()
+        addTextSize()
 
         val lines = Transcript.lines(this)
         if (lines.isNotEmpty()) {
@@ -194,6 +195,36 @@ class MainActivity : Activity() {
         key.setSpan(UnderlineSpan(), 0, 13, 0)
         key.setSpan(ForegroundColorSpan(Language.NEW_WORD), 18, key.length, 0)
         body.addView(label("", 16f, Color.WHITE, 20).apply { text = key })
+    }
+
+    private fun addTextSize() {
+        body.addView(label("Subtitle size", 14f, soft, 36))
+        val row = LinearLayout(this).apply {
+            gravity = Gravity.CENTER_VERTICAL
+            layoutParams = LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, dp(72)).apply { topMargin = dp(4) }
+        }
+        val sample = label("Hola", Prefs.textSize(this).toFloat(), Color.WHITE, 0).apply {
+            gravity = Gravity.CENTER
+            layoutParams = LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1f)
+        }
+        fun step(name: String, spoken: String, steps: Int) = label(name, 18f, Color.WHITE, 0).apply {
+            contentDescription = spoken
+            typeface = Typeface.DEFAULT_BOLD
+            gravity = Gravity.CENTER
+            background = GradientDrawable().apply {
+                cornerRadius = dp(14).toFloat()
+                setColor(Color.rgb(38, 42, 54))
+            }
+            layoutParams = LinearLayout.LayoutParams(dp(64), dp(48))
+            setOnClickListener {
+                Prefs.changeTextSize(this@MainActivity, steps)
+                sample.setTextSize(TypedValue.COMPLEX_UNIT_SP, Prefs.textSize(this@MainActivity).toFloat())
+            }
+        }
+        row.addView(step("A−", "Smaller subtitles", -1))
+        row.addView(sample)
+        row.addView(step("A+", "Bigger subtitles", 1))
+        body.addView(row)
     }
 
     private companion object {
