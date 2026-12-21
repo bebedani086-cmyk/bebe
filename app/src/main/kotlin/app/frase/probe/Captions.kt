@@ -125,6 +125,7 @@ class Captions(private val ctx: Service, private val onStop: () -> Unit) {
     private var tapped: IntRange? = null
     private var waiting: (() -> Unit)? = null
     private var pausedVideo = false
+    private var playOnReturn = false
     private val audio = ctx.getSystemService(AudioManager::class.java)
     private val checkPaused = Runnable { pausedVideo = card != null && !audio.isMusicActive }
 
@@ -241,6 +242,7 @@ class Captions(private val ctx: Service, private val onStop: () -> Unit) {
     }
 
     private fun goHome() {
+        playOnReturn = pausedVideo || audio.isMusicActive
         closeCard(resume = false)
         mediaKey(KeyEvent.KEYCODE_MEDIA_PAUSE)
         ctx.startActivity(
@@ -248,6 +250,12 @@ class Captions(private val ctx: Service, private val onStop: () -> Unit) {
                 .addFlags(Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_CLEAR_TOP or Intent.FLAG_ACTIVITY_SINGLE_TOP)
                 .putExtra(MainActivity.EXTRA_FROM_VIDEO, true),
         )
+    }
+
+    /** Starts the video again if it was playing when the user left it for Frase. */
+    fun returnToVideo() {
+        if (playOnReturn) main.postDelayed({ mediaKey(KeyEvent.KEYCODE_MEDIA_PLAY) }, 700)
+        playOnReturn = false
     }
 
     private fun toggleSettings() {

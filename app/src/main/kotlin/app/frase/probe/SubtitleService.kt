@@ -38,6 +38,8 @@ class SubtitleService : Service() {
 
         // Main thread only.
         private var current: SubtitleService? = null
+        fun returnToVideo() = current?.captions?.returnToVideo()
+
         var appOpen = false
             set(value) {
                 field = value

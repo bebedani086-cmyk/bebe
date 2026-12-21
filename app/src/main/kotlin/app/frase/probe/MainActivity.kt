@@ -148,6 +148,7 @@ class MainActivity : Activity() {
                 setOnClickListener {
                     fromVideo = false
                     moveTaskToBack(true) // the video app is right behind
+                    SubtitleService.returnToVideo()
                 }
             })
             addPractice()
