@@ -77,9 +77,9 @@ class Captions(private val ctx: Service, private val onStop: () -> Unit) {
     private val hideCaption = Runnable {
         speaking = false
         lastLine = null
-        caption.visibility = View.GONE
+        setVisible(caption, false)
     }
-    private val hideControls = Runnable { controls.visibility = View.GONE }
+    private val hideControls = Runnable { setVisible(controls, false) }
 
     init {
         makeTouchable()
@@ -114,18 +114,25 @@ class Captions(private val ctx: Service, private val onStop: () -> Unit) {
         caption.maxLines = 4
         put(text, 0)
         main.removeCallbacks(hideControls)
-        controls.visibility = View.VISIBLE
+        setVisible(controls, true)
     }
 
     private fun put(text: CharSequence, ms: Long) {
         caption.text = text
-        caption.visibility = View.VISIBLE
+        setVisible(caption, true)
         main.removeCallbacks(hideCaption)
         if (ms > 0) main.postDelayed(hideCaption, ms)
     }
 
+    /** Hides the whole window when it is empty: Android leaves the old picture on screen if it only shrinks to nothing. */
+    private fun setVisible(v: View, visible: Boolean) {
+        v.visibility = if (visible) View.VISIBLE else View.GONE
+        val empty = caption.visibility == View.GONE && controls.visibility == View.GONE
+        root.visibility = if (empty) View.GONE else View.VISIBLE
+    }
+
     fun showControls(ms: Long) {
-        controls.visibility = View.VISIBLE
+        setVisible(controls, true)
         main.removeCallbacks(hideControls)
         if (!failed) main.postDelayed(hideControls, ms)
     }
