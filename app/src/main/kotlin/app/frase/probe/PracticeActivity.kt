@@ -118,8 +118,8 @@ class PracticeActivity : Activity() {
         }, 120)
         val text = when {
             total == 0 -> "Watch a video in Spanish with subtitles on. New words and phrases will show up here."
-            total == 1 -> "You learned 1 word. It will come back in a few days so you don’t forget it."
-            else -> "You learned $total words and phrases. They will come back in a few days so you don’t forget them."
+            total == 1 -> "You learned 1 word. It will come back another day so you don’t forget it."
+            else -> "You learned $total words and phrases. They will come back another day so you don’t forget them."
         }
         content.add(label(text, 17f, light).apply { gravity = Gravity.CENTER }, 12)
         buttons.add(button("Done", yellow, dark) { finish() }, 0)
